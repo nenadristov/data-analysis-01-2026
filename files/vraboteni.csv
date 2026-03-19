@@ -1,0 +1,201 @@
+﻿id_vraboten,ime,prezime,grad,oddelenie,pozicija,nivo,plata_mkd,datum_vrabotuvanje,aktivno
+1,Riste,Stojanovska,Skopje,Menadzment,Direktor,Junior,48265,2016-07-25,Da
+2,Goran,Stefanovska,Skopje,IT,Programer,Medior,45771,2020-08-31,Da
+3,Vasko,Jakimovski,Kumanovo,Prodazba,Kluchen menadzер za smetki,Junior,45942,2021-08-10,Da
+4,Trajan,Tasevska,Skopje,Menadzment,Direktor,Senior,57324,2016-09-28,Da
+5,Ana,Nikolovski,Tetovo,IT,Data inzener,Junior,105512,2021-10-08,Da
+6,Lea,Micevski,Prilep,IT,QA Inzener,Senior,32486,2018-04-15,Da
+7,Goran,Andonovski,Kumanovo,IT,Programer,Junior,87820,2023-09-02,Da
+8,Vesna,Todorovska,Strumica,IT,QA Inzener,Medior,51407,2022-02-16,Da
+9,Tamara,Angelovska,Skopje,Pravna sluzba,Advokat,Medior,91673,2022-08-31,Da
+10,Irena,Ivanovska,Skopje,Finansii,Finansiski analiticar,Medior,61048,2022-03-06,Da
+11,Snezana,Georgievski,Strumica,IT,Sistem administrator,Senior,103071,2024-01-11,Da
+12,Nikola,Andonovski,Gostivar,Logistika,Vozac,Principal,54894,2022-05-08,Da
+13,Stefan,Kostovski,Skopje,Finansii,Revizor,Principal,78330,2017-12-12,Da
+14,Ognen,Naumovski,Tetovo,Marketing,Marketing specialist,Junior,119746,2016-07-20,Da
+15,Trajan,Jovanovska,Strumica,IT,Sistem administrator,Junior,84607,2023-11-19,Da
+16,David,Ilievski,Stip,Prodazba,Prodazben menadzer,Junior,48884,2021-03-16,Ne
+17,Snezana,Ivanovska,Skopje,Pravna sluzba,Advokat,Principal,98017,2018-10-25,Da
+18,Elena,Micevski,Skopje,Menadzment,Tim lider,Junior,50022,2020-08-12,Da
+19,Vesna,Jakimovski,Bitola,Pravna sluzba,Praven sovetnik,Junior,39520,2023-07-21,Da
+20,Mihaela,Georgievski,Ohrid,IT,Programer,Senior,113264,2024-11-08,Ne
+21,Sara,Jovanovska,Skopje,Logistika,Logisticar,Medior,33137,2020-06-13,Da
+22,Stefan,Atanasovska,Ohrid,Prodazba,Prodazben pretstavnik,Medior,50180,2024-10-13,Da
+23,Nina,Velkovska,Kocani,Menadzment,Tim lider,Senior,44109,2018-06-30,Da
+24,Luka,Causevski,Prilep,Prodazba,Prodazben pretstavnik,Medior,48551,2015-09-20,Da
+25,Goran,Todorovska,Skopje,IT,Programer,Junior,46749,2015-05-09,Ne
+26,Petar,Todorovska,Bitola,Pravna sluzba,Advokat,Principal,45352,2016-06-25,Da
+27,Sara,Tasevska,Ohrid,Chovecki resursi,HR Specialist,Principal,33961,2022-05-23,Da
+28,Viktorija,Micevski,Strumica,Menadzment,Izvrshen direktor,Principal,88970,2022-03-31,Da
+29,Lea,Georgievski,Kocani,IT,Sistem administrator,Principal,43201,2021-01-05,Da
+30,Elena,Kostovski,Ohrid,Finansii,Smetkovoditel,Junior,67097,2024-08-29,Ne
+31,Marija,Jakimovski,Prilep,IT,Programer,Principal,113005,2024-07-08,Da
+32,Sonja,Panovska,Skopje,Chovecki resursi,HR Specialist,Senior,40641,2015-01-09,Ne
+33,Nina,Tasevska,Kocani,Prodazba,Kluchen menadzер za smetki,Principal,65186,2023-03-12,Ne
+34,Stefan,Andonovski,Bitola,Finansii,Smetkovoditel,Senior,80022,2021-01-29,Da
+35,Marija,Jovanovska,Stip,Prodazba,Prodazben menadzer,Junior,112342,2020-12-15,Da
+36,Vesna,Ristovska,Skopje,Logistika,Logisticar,Medior,89145,2017-08-21,Da
+37,Goran,Hristovska,Skopje,Logistika,Logisticar,Senior,64826,2021-07-18,Da
+38,Nina,Kostovski,Skopje,Pravna sluzba,Advokat,Senior,47675,2019-06-10,Da
+39,Luka,Georgievski,Gostivar,IT,Programer,Junior,68537,2021-04-25,Ne
+40,Irena,Andonovski,Prilep,Marketing,Marketing specialist,Medior,113660,2024-11-17,Da
+41,Tamara,Mitrevska,Skopje,Prodazba,Prodazben menadzer,Junior,91836,2021-11-10,Ne
+42,Snezana,Krstevski,Prilep,Marketing,Kontent menadzер,Junior,34841,2024-11-05,Da
+43,Ognen,Stojanovska,Kumanovo,Prodazba,Prodazben pretstavnik,Senior,50873,2021-10-13,Da
+44,Ivan,Atanasovska,Veles,Marketing,Kontent menadzер,Principal,71411,2024-06-27,Da
+45,Simon,Kostovski,Skopje,IT,Data inzener,Medior,98256,2022-02-22,Ne
+46,Lea,Micevski,Prilep,Menadzment,Direktor,Medior,78286,2016-04-03,Da
+47,Irena,Jovanovska,Strumica,Marketing,Kontent menadzер,Senior,77490,2019-10-27,Da
+48,Tamara,Causevski,Gostivar,IT,Data inzener,Senior,44957,2017-10-19,Da
+49,Trajan,Velkovska,Gostivar,Chovecki resursi,HR Menadzer,Medior,96200,2017-08-27,Ne
+50,Ognen,Stefanovska,Skopje,Finansii,Revizor,Medior,112826,2023-10-10,Ne
+51,Metodi,Ristovska,Kocani,Menadzment,Izvrshen direktor,Medior,61341,2015-06-08,Ne
+52,Ivan,Krstevski,Gostivar,Prodazba,Kluchen menadzер za smetki,Medior,53993,2023-12-02,Ne
+53,Aleksandar,Atanasovska,Skopje,Chovecki resursi,Regruter,Senior,51467,2015-10-12,Ne
+54,Tamara,Jakimovski,Prilep,Chovecki resursi,HR Menadzer,Junior,118209,2021-01-05,Da
+55,Ana,Causevski,Bitola,Finansii,Revizor,Principal,116441,2017-12-23,Da
+56,Tamara,Ivanovska,Kocani,Marketing,Dizajner,Medior,82590,2020-09-25,Da
+57,Metodi,Jovanovska,Kumanovo,Chovecki resursi,HR Specialist,Medior,74392,2024-01-17,Da
+58,Tamara,Stefanovska,Skopje,Pravna sluzba,Advokat,Senior,84200,2022-06-10,Da
+59,Petar,Mitrevska,Veles,Chovecki resursi,Regruter,Medior,63228,2018-04-26,Da
+60,Viktorija,Atanasovska,Tetovo,Pravna sluzba,Praven sovetnik,Junior,83474,2018-05-17,Da
+61,Kristina,Mitrevska,Skopje,Chovecki resursi,HR Menadzer,Principal,82633,2018-08-12,Da
+62,Snezana,Andonovski,Prilep,Prodazba,Prodazben menadzer,Senior,41121,2015-12-14,Da
+63,Nikola,Krstevski,Kocani,Finansii,Revizor,Junior,54490,2024-01-17,Da
+64,Marija,Todorovska,Ohrid,Logistika,Logisticar,Medior,68265,2024-12-08,Da
+65,Vasko,Blazevski,Tetovo,Prodazba,Kluchen menadzер za smetki,Junior,48179,2022-05-11,Da
+66,Trajan,Stefanovska,Skopje,Finansii,Revizor,Junior,74206,2015-07-25,Da
+67,Luka,Dimitrovski,Kocani,Prodazba,Prodazben menadzer,Principal,75458,2021-04-08,Da
+68,Mihaela,Krstevski,Kumanovo,Prodazba,Kluchen menadzер za smetki,Medior,103904,2021-02-22,Da
+69,Lea,Popovska,Ohrid,Prodazba,Kluchen menadzер za smetki,Principal,96419,2024-06-02,Da
+70,Riste,Todorovska,Bitola,Prodazba,Prodazben pretstavnik,Senior,92787,2017-08-18,Da
+71,Ognen,Velkovska,Skopje,Finansii,Smetkovoditel,Medior,46970,2022-10-13,Da
+72,Nikola,Stefanovska,Tetovo,Marketing,Kontent menadzер,Principal,69263,2015-09-13,Da
+73,David,Causevski,Kocani,Logistika,Vozac,Principal,26856,2024-11-16,Da
+74,Sonja,Petrovski,Bitola,Marketing,Dizajner,Medior,106078,2024-05-16,Da
+75,Sonja,Todorovska,Bitola,Chovecki resursi,Regruter,Principal,27757,2018-10-08,Da
+76,Lea,Ristovska,Strumica,Prodazba,Prodazben pretstavnik,Principal,118169,2020-12-27,Da
+77,Goran,Naumovski,Veles,IT,Programer,Medior,86061,2016-07-09,Ne
+78,Marija,Kostovski,Tetovo,Marketing,Marketing specialist,Principal,68196,2018-10-14,Da
+79,Metodi,Spasovski,Strumica,Chovecki resursi,Regruter,Junior,104317,2020-04-10,Da
+80,Tamara,Todorovska,Veles,IT,Programer,Junior,96652,2017-10-09,Da
+81,Mihaela,Dimitrovski,Skopje,Finansii,Finansiski analiticar,Principal,88599,2021-04-29,Ne
+82,Vasko,Kostovski,Kocani,Marketing,Marketing specialist,Medior,82560,2023-05-22,Da
+83,Kristina,Stojanovska,Stip,IT,Data inzener,Medior,79701,2019-03-18,Da
+84,Nikola,Naumovski,Kumanovo,Pravna sluzba,Praven sovetnik,Junior,34681,2023-08-31,Da
+85,Biljana,Naumovski,Kocani,IT,Data inzener,Senior,75611,2022-06-02,Da
+86,Aleksandar,Popovska,Tetovo,Prodazba,Prodazben pretstavnik,Principal,66185,2019-01-23,Da
+87,Vasko,Dimitrovski,Tetovo,Finansii,Revizor,Principal,74566,2022-04-18,Da
+88,Luka,Stefanovska,Strumica,Menadzment,Tim lider,Junior,50498,2024-07-20,Da
+89,Metodi,Causevski,Ohrid,Finansii,Finansiski analiticar,Junior,79136,2022-06-29,Da
+90,Sonja,Popovska,Bitola,Finansii,Finansiski analiticar,Senior,45151,2023-12-12,Da
+91,Ognen,Hristovska,Kumanovo,Marketing,Kontent menadzер,Principal,25964,2017-02-21,Da
+92,Sonja,Velkovska,Kocani,Finansii,Revizor,Junior,70229,2022-12-25,Da
+93,Nikola,Mitrevska,Skopje,Chovecki resursi,HR Menadzer,Principal,48114,2022-06-12,Da
+94,Irena,Trajkovski,Bitola,Chovecki resursi,HR Menadzer,Senior,77287,2018-12-12,Da
+95,Kristina,Kostovski,Skopje,IT,Sistem administrator,Medior,54977,2023-05-01,Da
+96,Ivan,Andonovski,Kumanovo,Prodazba,Kluchen menadzер za smetki,Senior,93836,2023-07-11,Da
+97,Ana,Krstevski,Skopje,Marketing,Marketing specialist,Medior,59284,2018-05-23,Da
+98,Metodi,Jovanovska,Skopje,Prodazba,Kluchen menadzер za smetki,Principal,91255,2016-06-01,Da
+99,Ana,Popovska,Skopje,Logistika,Koordinator,Junior,69593,2019-12-10,Da
+100,Metodi,Popovska,Ohrid,IT,Programer,Junior,63067,2015-10-31,Da
+101,Stefan,Dimitrovski,Kocani,Logistika,Koordinator,Principal,33092,2017-10-13,Da
+102,Mihaela,Hristovska,Kocani,Logistika,Logisticar,Principal,98691,2019-04-08,Da
+103,Kristina,Popovska,Stip,Chovecki resursi,Regruter,Junior,79020,2015-09-04,Da
+104,Trajan,Andonovski,Veles,Finansii,Finansiski analiticar,Junior,87741,2016-10-05,Da
+105,Elena,Petrovski,Tetovo,Prodazba,Prodazben menadzer,Senior,81412,2018-04-07,Da
+106,Vasko,Mitrevska,Kumanovo,Prodazba,Prodazben pretstavnik,Medior,90302,2017-12-19,Da
+107,Viktorija,Stojanovska,Prilep,Finansii,Revizor,Junior,39154,2017-12-24,Da
+108,Marija,Ristovska,Kocani,Marketing,Kontent menadzер,Principal,96151,2021-05-20,Ne
+109,Ana,Micevski,Kumanovo,Marketing,Kontent menadzер,Principal,63238,2018-01-20,Da
+110,Luka,Nikolovski,Stip,IT,QA Inzener,Junior,94781,2021-10-08,Da
+111,Sara,Atanasovska,Strumica,Logistika,Vozac,Senior,115325,2023-07-30,Da
+112,Goran,Jovanovska,Kocani,Finansii,Finansiski analiticar,Medior,74302,2019-12-17,Ne
+113,Goran,Stefanovska,Veles,Prodazba,Prodazben pretstavnik,Junior,69651,2019-07-31,Da
+114,Vesna,Ristovska,Bitola,Chovecki resursi,HR Menadzer,Junior,72070,2022-06-06,Ne
+115,Luka,Nikolovski,Bitola,Marketing,Dizajner,Junior,36013,2023-08-31,Da
+116,Snezana,Popovska,Prilep,Prodazba,Kluchen menadzер za smetki,Principal,30149,2020-10-24,Da
+117,Riste,Micevski,Kocani,IT,Sistem administrator,Principal,50370,2016-06-20,Ne
+118,Ognen,Blazevski,Ohrid,IT,Programer,Medior,117449,2021-10-29,Da
+119,Kristina,Velkovska,Skopje,Prodazba,Kluchen menadzер za smetki,Principal,33855,2024-06-08,Ne
+120,Ana,Jakimovski,Strumica,Finansii,Finansiski analiticar,Senior,113602,2018-04-10,Da
+121,Viktorija,Krstevski,Ohrid,Prodazba,Prodazben pretstavnik,Medior,68395,2016-08-15,Da
+122,Vesna,Nikolovski,Bitola,Chovecki resursi,Regruter,Junior,113754,2020-09-10,Da
+123,Kristina,Ivanovska,Bitola,Logistika,Vozac,Principal,119896,2020-06-28,Ne
+124,Irena,Panovska,Bitola,Marketing,Kontent menadzер,Senior,97473,2019-03-26,Da
+125,Vesna,Andonovski,Kumanovo,Finansii,Revizor,Junior,61382,2024-08-07,Da
+126,Boris,Ivanovska,Ohrid,Menadzment,Direktor,Medior,61677,2022-06-11,Da
+127,Sonja,Jovanovska,Skopje,Prodazba,Prodazben menadzer,Principal,56539,2016-02-16,Ne
+128,Ana,Trajkovski,Gostivar,Prodazba,Prodazben pretstavnik,Medior,93632,2019-08-07,Ne
+129,Nikola,Panovska,Kocani,Marketing,Dizajner,Senior,84210,2019-06-17,Da
+130,Vesna,Atanasovska,Strumica,Prodazba,Kluchen menadzер za smetki,Principal,115643,2022-01-11,Da
+131,Vesna,Velkovska,Skopje,Logistika,Logisticar,Medior,47303,2022-09-04,Ne
+132,Lea,Nikolovski,Tetovo,IT,Programer,Junior,67149,2022-10-13,Da
+133,Marija,Georgievski,Kocani,IT,Data inzener,Principal,59054,2019-10-31,Da
+134,Goran,Atanasovska,Kocani,Finansii,Smetkovoditel,Medior,41632,2021-11-01,Ne
+135,Sonja,Zdravevska,Stip,Finansii,Smetkovoditel,Junior,68809,2017-11-06,Da
+136,Ognen,Tasevska,Ohrid,Marketing,Kontent menadzер,Senior,76927,2015-10-30,Da
+137,Goran,Mitrevska,Veles,Chovecki resursi,HR Menadzer,Principal,48759,2024-06-24,Da
+138,Vesna,Panovska,Skopje,Finansii,Finansiski analiticar,Senior,79333,2021-06-12,Da
+139,Aleksandar,Krstevski,Veles,Chovecki resursi,Regruter,Junior,25769,2024-09-13,Da
+140,Nina,Hristovska,Kumanovo,Prodazba,Kluchen menadzер za smetki,Senior,98695,2017-07-31,Da
+141,Sara,Jakimovski,Skopje,Logistika,Koordinator,Medior,89388,2023-01-31,Da
+142,Riste,Stojanovska,Gostivar,Pravna sluzba,Praven sovetnik,Senior,54349,2019-12-11,Da
+143,Lea,Dimitrovski,Skopje,Marketing,Dizajner,Senior,96011,2016-12-20,Da
+144,Petar,Trajkovski,Gostivar,Marketing,Marketing specialist,Senior,49412,2024-03-31,Ne
+145,Lea,Popovska,Bitola,IT,QA Inzener,Medior,116475,2016-07-30,Da
+146,Vesna,Atanasovska,Kumanovo,Pravna sluzba,Advokat,Junior,116891,2024-01-09,Da
+147,Biljana,Ilievski,Skopje,Marketing,Kontent menadzер,Senior,36741,2019-02-18,Da
+148,Goran,Ilievski,Strumica,Pravna sluzba,Advokat,Senior,35293,2017-08-15,Da
+149,Nina,Hristovska,Skopje,Pravna sluzba,Praven sovetnik,Senior,85363,2020-03-16,Ne
+150,Riste,Stefanovska,Skopje,Finansii,Smetkovoditel,Junior,114895,2018-05-31,Ne
+151,Ana,Todorovska,Gostivar,Prodazba,Prodazben pretstavnik,Principal,61921,2019-02-28,Da
+152,Goran,Ivanovska,Kumanovo,Finansii,Finansiski analiticar,Principal,87218,2024-05-07,Da
+153,Metodi,Jovanovska,Kumanovo,Marketing,Marketing specialist,Junior,67121,2017-08-25,Ne
+154,Snezana,Angelovska,Prilep,Pravna sluzba,Advokat,Junior,30752,2018-02-04,Da
+155,Vesna,Krstevski,Ohrid,IT,Sistem administrator,Junior,85962,2021-09-11,Ne
+156,Biljana,Georgievski,Skopje,Finansii,Revizor,Medior,44495,2024-04-21,Da
+157,Goran,Andonovski,Strumica,Finansii,Finansiski analiticar,Junior,98565,2023-11-05,Ne
+158,Metodi,Popovska,Skopje,Finansii,Revizor,Junior,48812,2016-12-15,Da
+159,Stefan,Petrovski,Bitola,Finansii,Revizor,Medior,55758,2016-12-14,Da
+160,Lea,Stefanovska,Prilep,IT,Programer,Junior,70243,2023-09-22,Da
+161,Luka,Trajkovski,Skopje,Logistika,Logisticar,Senior,94088,2024-09-21,Da
+162,Luka,Jakimovski,Skopje,IT,QA Inzener,Principal,105493,2019-10-13,Da
+163,Vasko,Zdravevska,Ohrid,IT,Programer,Senior,55601,2016-08-30,Da
+164,Mihaela,Jakimovski,Stip,Prodazba,Prodazben menadzer,Principal,55893,2021-09-12,Da
+165,Petar,Hristovska,Tetovo,IT,Programer,Medior,106015,2022-04-20,Ne
+166,Viktorija,Micevski,Gostivar,Finansii,Finansiski analiticar,Junior,57199,2020-02-01,Da
+167,Boris,Stefanovska,Bitola,Pravna sluzba,Advokat,Principal,60559,2016-09-17,Da
+168,Nikola,Nikolovski,Strumica,IT,Programer,Medior,66028,2023-05-08,Da
+169,Irena,Jovanovska,Stip,Prodazba,Prodazben menadzer,Principal,56316,2016-05-15,Da
+170,Vesna,Zdravevska,Kumanovo,IT,Data inzener,Medior,82039,2018-12-11,Da
+171,Stefan,Atanasovska,Ohrid,Finansii,Smetkovoditel,Senior,58261,2021-03-28,Da
+172,Goran,Todorovska,Kocani,Chovecki resursi,HR Menadzer,Junior,117582,2024-03-06,Da
+173,Mihaela,Zdravevska,Veles,Menadzment,Direktor,Senior,27751,2018-01-24,Da
+174,Nina,Georgievski,Bitola,IT,Sistem administrator,Junior,107637,2021-05-08,Da
+175,Stefan,Ivanovska,Veles,IT,Programer,Principal,95881,2017-05-31,Da
+176,Boris,Ristovska,Bitola,Marketing,Kontent menadzер,Junior,55816,2021-05-13,Da
+177,Stefan,Ristovska,Kocani,Logistika,Logisticar,Principal,89027,2018-01-19,Da
+178,Sonja,Hristovska,Ohrid,Chovecki resursi,Regruter,Principal,45479,2020-09-29,Da
+179,Ana,Mitrevska,Veles,Pravna sluzba,Advokat,Principal,75059,2018-06-17,Da
+180,Mihaela,Jovanovska,Skopje,Finansii,Finansiski analiticar,Senior,114806,2023-08-10,Da
+181,Kristina,Georgievski,Skopje,IT,QA Inzener,Medior,95966,2016-12-20,Da
+182,Petar,Velkovska,Strumica,Pravna sluzba,Advokat,Principal,31847,2024-08-30,Da
+183,Aleksandar,Micevski,Gostivar,IT,Data inzener,Principal,79697,2021-06-06,Da
+184,Kristina,Stojanovska,Tetovo,IT,Data inzener,Senior,41328,2021-12-06,Da
+185,Nikola,Stefanovska,Strumica,IT,Sistem administrator,Principal,66389,2019-06-29,Da
+186,Vesna,Mitrevska,Kumanovo,Marketing,Marketing specialist,Junior,56642,2016-11-19,Da
+187,Petar,Trajkovski,Skopje,Marketing,Dizajner,Medior,94101,2024-03-08,Da
+188,Sara,Stojanovska,Skopje,Marketing,Marketing specialist,Junior,41482,2016-09-18,Da
+189,Elena,Spasovski,Veles,Prodazba,Kluchen menadzер za smetki,Senior,96672,2023-07-10,Da
+190,Vesna,Jakimovski,Bitola,Finansii,Finansiski analiticar,Senior,31487,2019-12-17,Da
+191,Goran,Jovanovska,Bitola,Prodazba,Prodazben pretstavnik,Senior,54489,2020-01-26,Da
+192,Simon,Mitrevska,Skopje,Pravna sluzba,Praven sovetnik,Junior,83426,2020-09-07,Da
+193,Luka,Zdravevska,Kocani,Logistika,Vozac,Medior,42883,2021-10-14,Da
+194,Marija,Micevski,Skopje,Marketing,Kontent menadzер,Medior,33011,2022-03-31,Da
+195,Vasko,Micevski,Ohrid,Prodazba,Prodazben menadzer,Senior,82932,2019-01-30,Da
+196,David,Stefanovska,Kocani,Marketing,Kontent menadzер,Senior,81799,2023-11-07,Da
+197,Nikola,Georgievski,Skopje,Prodazba,Prodazben menadzer,Medior,61724,2017-10-29,Da
+198,Boris,Nikolovski,Stip,Pravna sluzba,Praven sovetnik,Principal,112091,2018-06-24,Ne
+199,Stefan,Hristovska,Kumanovo,IT,Data inzener,Medior,78098,2022-03-20,Da
+200,Snezana,Blazevski,Strumica,Menadzment,Tim lider,Principal,111683,2016-01-18,Da

@@ -1,0 +1,143 @@
+﻿kontakt_id,ime,prezime,kompanija,pozicija,email,telefon,grad,status,izvor_na_lead,vrednost_mkd,datum_kontakt
+1,Viktorija,Atanasovska,Бетон,Marketing Director,viktorija.atanasovska@mk,+389 73 144 819,Tetovo,Closed Won,Referral,416017,2024-07-13
+2,Trajan,Jakimovski,Охис,Business Developer,trajan.jakimovski@outlook.com,+389 73 160 272,Ohrid,Qualified,Referral,913267,2023-04-05
+3,Riste,Mitrevska,Витаминка,Marketing Director,riste.mitrevska@mk,+389 77 343 822,Kumanovo,Prospect,LinkedIn,1130833,2024-12-09
+4,Stefan,Jakimovski,Тутунски комбинат,Procurement Manager,stefan.jakimovski@yahoo.com,+389 72 701 676,Kocani,Prospect,Referral,1369950,2023-05-01
+5,Viktorija,Ristovska,Alkaloid AD,Marketing Director,viktorija.ristovska@company.mk,+389 77 959 884,Prilep,Negotiation,Website,290078,2024-12-07
+6,Aleksandar,Angelovska,Скопски пазар,Sales Manager,aleksandar.angelovska@gmail.com,+389 70 387 411,Kumanovo,Prospect,LinkedIn,1521411,2023-11-13
+7,Ana,Ristovska,Тутунски комбинат,HR Director,ana.ristovska@mk,+389 79 471 396,Skopje,Prospect,Trade fair,200613,2023-02-16
+8,Luka,Panovska,Работилница,IT Manager,luka.panovska@company.mk,+389 74 211 760,Kocani,Negotiation,Cold call,1074130,2023-07-14
+9,Boris,Petrovski,Тутунски комбинат,CFO,boris.petrovski@outlook.com,+389 79 848 768,Bitola,Closed Lost,Referral,1419593,2023-09-09
+10,Stefan,Ivanovska,Alkaloid AD,CEO,stefan.ivanovska@mk,+389 72 403 476,Tetovo,Prospect,Email campaign,1151919,2024-11-29
+11,Ana,Ivanovska,Макпетрол,COO,ana.ivanovska@outlook.com,+389 76 288 762,Tetovo,Qualified,Referral,532818,2024-01-13
+12,Irena,Angelovska,Макпетрол,Sales Manager,irena.angelovska@gmail.com,+389 70 209 680,Ohrid,Closed Lost,Email campaign,895618,2023-02-21
+13,Sonja,Stefanovska,Скопски пазар,Marketing Director,sonja.stefanovska@outlook.com,+389 79 695 741,Tetovo,Lead,Website,1492807,2023-08-21
+14,Stefan,Micevski,Alkaloid AD,Operations Manager,stefan.micevski@gmail.com,+389 70 971 550,Skopje,Negotiation,Website,507756,2024-01-17
+15,Marija,Hristovska,Витаминка,Business Developer,marija.hristovska@mk,+389 72 390 173,Veles,Closed Lost,LinkedIn,1129240,2024-12-28
+16,Ognen,Georgievski,Работилница,HR Director,ognen.georgievski@gmail.com,+389 72 842 268,Strumica,Negotiation,Referral,58794,2024-03-29
+17,Snezana,Angelovska,Илинден груп,Sales Manager,snezana.angelovska@mk,+389 71 655 431,Tetovo,Closed Won,Cold call,948367,2024-07-01
+18,David,Hristovska,Илинден груп,CFO,david.hristovska@gmail.com,+389 75 723 774,Stip,Qualified,Trade fair,1247736,2024-03-07
+19,Sonja,Atanasovska,Alkaloid AD,Marketing Director,sonja.atanasovska@outlook.com,+389 75 643 748,Kumanovo,Lead,Website,516581,2024-11-25
+20,Vasko,Nikolovski,Витаминка,COO,vasko.nikolovski@outlook.com,+389 78 694 526,Kumanovo,Qualified,Trade fair,553816,2024-08-01
+21,David,Kostovski,Работилница,Sales Manager,david.kostovski@yahoo.com,+389 73 661 867,Bitola,Lead,Website,1858109,2023-09-17
+22,Ivan,Trajkovski,Alkaloid AD,Procurement Manager,ivan.trajkovski@mk,+389 73 667 569,Bitola,Prospect,Trade fair,1251053,2024-12-14
+23,Lea,Trajkovski,Илинден груп,COO,lea.trajkovski@gmail.com,+389 76 795 175,Kocani,Negotiation,Website,1860842,2024-05-30
+24,Petar,Blazevski,Витаминка,CFO,petar.blazevski@company.mk,+389 71 571 950,Ohrid,Closed Lost,Cold call,1191479,2023-06-25
+25,Goran,Panovska,Витаминка,CFO,goran.panovska@yahoo.com,+389 75 894 733,Stip,Lead,Cold call,546819,2023-02-18
+26,Marija,Petrovski,Работилница,COO,marija.petrovski@yahoo.com,+389 77 407 223,Strumica,Closed Lost,Website,943335,2023-03-31
+27,Vesna,Andonovski,Илинден груп,CFO,vesna.andonovski@outlook.com,+389 72 475 863,Prilep,Qualified,Email campaign,1477153,2023-01-12
+28,Ana,Todorovska,Тутунски комбинат,Business Developer,ana.todorovska@company.mk,+389 75 839 600,Stip,Lead,Trade fair,791222,2023-04-13
+29,Irena,Georgievski,Витаминка,COO,irena.georgievski@gmail.com,+389 70 791 348,Kumanovo,Qualified,Referral,455060,2024-12-11
+30,Aleksandar,Naumovski,Скопски пазар,CFO,aleksandar.naumovski@gmail.com,+389 77 213 175,Prilep,Qualified,Website,365086,2024-07-21
+31,Vesna,Atanasovska,Alkaloid AD,Operations Manager,vesna.atanasovska@yahoo.com,+389 79 996 356,Kumanovo,Closed Won,Email campaign,1646863,2023-10-03
+32,Aleksandar,Petrovski,Тутунски комбинат,Marketing Director,aleksandar.petrovski@mk,+389 78 595 994,Strumica,Lead,LinkedIn,206455,2023-07-06
+33,Simon,Jakimovski,Alkaloid AD,COO,simon.jakimovski@mk,+389 77 262 809,Kocani,Negotiation,Cold call,530686,2024-09-17
+34,Nikola,Angelovska,Тутунски комбинат,Business Developer,nikola.angelovska@yahoo.com,+389 74 234 703,Stip,Closed Won,LinkedIn,493296,2023-06-23
+35,Lea,Micevski,Тутунски комбинат,COO,lea.micevski@mk,+389 76 462 421,Stip,Lead,Referral,1264589,2024-05-10
+36,Sara,Petrovski,Охис,HR Director,sara.petrovski@company.mk,+389 70 746 249,Veles,Closed Lost,Email campaign,351257,2023-10-07
+37,Metodi,Nikolovski,Бетон,Procurement Manager,metodi.nikolovski@outlook.com,+389 79 687 640,Kocani,Closed Won,Website,1515089,2023-02-04
+38,Ognen,Stojanovska,Охис,Operations Manager,ognen.stojanovska@company.mk,+389 71 471 910,Bitola,Qualified,Website,1880422,2023-05-25
+39,Kristina,Georgievski,Работилница,IT Manager,kristina.georgievski@company.mk,+389 73 458 993,Skopje,Closed Won,Email campaign,901364,2023-12-09
+40,Vasko,Georgievski,Alkaloid AD,IT Manager,vasko.georgievski@mk,+389 78 476 349,Ohrid,Prospect,Referral,366271,2023-05-19
+41,Aleksandar,Atanasovska,Скопски пазар,Operations Manager,aleksandar.atanasovska@mk,+389 76 682 890,Tetovo,Qualified,Website,1280593,2023-03-09
+42,Kristina,Ivanovska,Макпетрол,Procurement Manager,kristina.ivanovska@company.mk,+389 78 774 448,Strumica,Lead,Website,1273361,2023-03-23
+43,Elena,Mitrevska,Илинден груп,IT Manager,elena.mitrevska@mk,+389 75 893 806,Kumanovo,Negotiation,Email campaign,1870972,2023-03-11
+44,Boris,Ristovska,Макпетрол,Procurement Manager,boris.ristovska@company.mk,+389 70 876 268,Skopje,Closed Lost,Referral,546818,2024-12-22
+45,Ivan,Jovanovska,Фени индустри,HR Director,ivan.jovanovska@yahoo.com,+389 79 389 984,Ohrid,Closed Won,Email campaign,258813,2023-07-21
+46,Lea,Jovanovska,Витаминка,COO,lea.jovanovska@gmail.com,+389 71 175 928,Skopje,Closed Won,Referral,1557882,2023-05-20
+47,Ivan,Kostovski,Бетон,CEO,ivan.kostovski@outlook.com,+389 70 317 429,Kumanovo,Qualified,Email campaign,106800,2024-10-26
+48,David,Hristovska,Alkaloid AD,IT Manager,david.hristovska@yahoo.com,+389 70 984 524,Stip,Lead,LinkedIn,1363469,2024-09-19
+49,Trajan,Panovska,Илинден груп,Operations Manager,trajan.panovska@outlook.com,+389 77 994 113,Stip,Lead,Referral,1233085,2024-10-31
+50,Marija,Stefanovska,Илинден груп,IT Manager,marija.stefanovska@yahoo.com,+389 71 119 259,Stip,Prospect,Website,1160404,2023-04-03
+51,Simon,Angelovska,Фени индустри,IT Manager,simon.angelovska@company.mk,+389 79 986 668,Stip,Prospect,Email campaign,1311581,2024-08-11
+52,Sara,Ivanovska,Илинден груп,Procurement Manager,sara.ivanovska@mk,+389 70 894 762,Kumanovo,Qualified,Email campaign,1670272,2024-07-16
+53,Irena,Kostovski,Тутунски комбинат,Business Developer,irena.kostovski@company.mk,+389 74 235 358,Stip,Lead,Trade fair,1047748,2023-04-13
+54,Stefan,Jakimovski,Охис,Operations Manager,stefan.jakimovski@gmail.com,+389 70 739 237,Ohrid,Lead,LinkedIn,1189323,2024-05-28
+55,Irena,Ristovska,Макпетрол,COO,irena.ristovska@outlook.com,+389 72 281 991,Stip,Closed Lost,Website,1158340,2023-01-30
+56,Trajan,Blazevski,Охис,HR Director,trajan.blazevski@mk,+389 73 751 452,Skopje,Negotiation,Cold call,494790,2023-11-28
+57,Ana,Atanasovska,Работилница,CEO,ana.atanasovska@gmail.com,+389 76 790 984,Veles,Qualified,LinkedIn,528395,2024-07-31
+58,Viktorija,Ilievski,Alkaloid AD,Sales Manager,viktorija.ilievski@gmail.com,+389 74 121 368,Stip,Closed Lost,Cold call,557152,2023-08-25
+59,Ivan,Georgievski,Витаминка,Operations Manager,ivan.georgievski@outlook.com,+389 74 610 321,Tetovo,Closed Won,Website,1051119,2023-10-01
+60,Simon,Mitrevska,Макпетрол,CFO,simon.mitrevska@outlook.com,+389 70 597 993,Strumica,Prospect,Website,720602,2024-11-30
+61,Mihaela,Micevski,Охис,COO,mihaela.micevski@gmail.com,+389 73 971 853,Tetovo,Qualified,LinkedIn,1685390,2024-03-25
+62,Viktorija,Dimitrovski,Макпетрол,CEO,viktorija.dimitrovski@gmail.com,+389 72 109 236,Bitola,Qualified,Website,1104090,2023-12-27
+63,Trajan,Ristovska,Скопски пазар,Operations Manager,trajan.ristovska@gmail.com,+389 76 447 757,Skopje,Closed Lost,Email campaign,881888,2023-12-10
+64,Goran,Todorovska,Охис,CEO,goran.todorovska@gmail.com,+389 72 616 709,Bitola,Prospect,Trade fair,952816,2024-12-16
+65,Lea,Petrovski,Alkaloid AD,IT Manager,lea.petrovski@gmail.com,+389 71 223 599,Tetovo,Prospect,Trade fair,948576,2023-01-03
+66,Sara,Atanasovska,Бетон,Marketing Director,sara.atanasovska@company.mk,+389 78 215 642,Stip,Qualified,Cold call,1976635,2023-03-21
+67,Ivan,Todorovska,Работилница,CFO,ivan.todorovska@outlook.com,+389 72 115 370,Kocani,Qualified,LinkedIn,140581,2023-07-21
+68,Marija,Stefanovska,Витаминка,Business Developer,marija.stefanovska@outlook.com,+389 74 110 433,Kocani,Closed Lost,LinkedIn,1419680,2024-04-09
+69,Kristina,Velkovska,Тутунски комбинат,Operations Manager,kristina.velkovska@outlook.com,+389 76 532 425,Veles,Closed Won,Cold call,853158,2023-06-04
+70,Trajan,Ilievski,Фени индустри,Marketing Director,trajan.ilievski@gmail.com,+389 73 722 613,Ohrid,Qualified,Email campaign,1331166,2024-01-22
+71,Simon,Andonovski,Alkaloid AD,CFO,simon.andonovski@gmail.com,+389 79 902 134,Kocani,Closed Lost,LinkedIn,901064,2024-12-11
+72,Boris,Atanasovska,Alkaloid AD,HR Director,boris.atanasovska@company.mk,+389 75 566 691,Kumanovo,Lead,Cold call,1614908,2024-10-24
+73,Petar,Georgievski,Илинден груп,Business Developer,petar.georgievski@mk,+389 73 944 744,Bitola,Closed Lost,Cold call,794914,2024-12-30
+74,David,Trajkovski,Макпетрол,COO,david.trajkovski@outlook.com,+389 71 743 916,Prilep,Closed Won,Email campaign,518218,2024-09-19
+75,Metodi,Panovska,Работилница,IT Manager,metodi.panovska@company.mk,+389 79 588 684,Stip,Prospect,Website,188097,2024-06-25
+76,Petar,Andonovski,Бетон,Marketing Director,petar.andonovski@outlook.com,+389 73 789 276,Skopje,Prospect,Email campaign,1015316,2023-07-01
+77,Boris,Ilievski,Тутунски комбинат,Operations Manager,boris.ilievski@gmail.com,+389 76 257 819,Stip,Qualified,Cold call,265593,2024-01-09
+78,Snezana,Trajkovski,Бетон,Procurement Manager,snezana.trajkovski@mk,+389 71 381 505,Kumanovo,Qualified,Cold call,1507553,2023-04-25
+79,Riste,Panovska,Работилница,Marketing Director,riste.panovska@company.mk,+389 72 106 796,Ohrid,Prospect,Referral,1075038,2024-06-17
+80,Mihaela,Angelovska,Бетон,IT Manager,mihaela.angelovska@mk,+389 74 118 669,Skopje,Prospect,LinkedIn,1246530,2023-09-23
+81,Goran,Ristovska,Макпетрол,Business Developer,goran.ristovska@outlook.com,+389 75 361 347,Kumanovo,Qualified,Cold call,241530,2024-06-21
+82,Vesna,Nikolovski,Охис,Marketing Director,vesna.nikolovski@mk,+389 74 732 899,Veles,Qualified,LinkedIn,1554505,2024-03-29
+83,Tamara,Jovanovska,Работилница,Procurement Manager,tamara.jovanovska@mk,+389 76 763 722,Strumica,Qualified,Referral,550434,2024-01-30
+84,Stefan,Hristovska,Охис,COO,stefan.hristovska@outlook.com,+389 71 781 308,Veles,Qualified,LinkedIn,217644,2024-04-01
+85,David,Trajkovski,Фени индустри,HR Director,david.trajkovski@gmail.com,+389 71 707 677,Veles,Negotiation,Cold call,1519988,2024-03-22
+86,Sonja,Ristovska,Работилница,HR Director,sonja.ristovska@mk,+389 77 238 624,Veles,Lead,Email campaign,537410,2023-07-25
+87,Irena,Jovanovska,Alkaloid AD,Procurement Manager,irena.jovanovska@company.mk,+389 75 887 496,Bitola,Negotiation,LinkedIn,238852,2023-08-15
+88,Goran,Petrovski,Работилница,HR Director,goran.petrovski@gmail.com,+389 73 677 565,Stip,Lead,Email campaign,469086,2024-12-29
+89,Sonja,Jovanovska,Бетон,Operations Manager,sonja.jovanovska@company.mk,+389 72 516 936,Stip,Lead,Email campaign,355186,2023-11-25
+90,Ivan,Trajkovski,Alkaloid AD,Marketing Director,ivan.trajkovski@company.mk,+389 74 632 368,Prilep,Lead,Referral,854728,2023-09-19
+91,Irena,Ilievski,Бетон,Operations Manager,irena.ilievski@gmail.com,+389 74 411 354,Prilep,Negotiation,Cold call,1846506,2024-07-06
+92,Kristina,Andonovski,Витаминка,CEO,kristina.andonovski@yahoo.com,+389 78 767 482,Strumica,Negotiation,Email campaign,1075480,2024-12-27
+93,Stefan,Angelovska,Витаминка,IT Manager,stefan.angelovska@yahoo.com,+389 77 823 669,Skopje,Closed Lost,LinkedIn,1579368,2023-11-18
+94,Irena,Nikolovski,Фени индустри,COO,irena.nikolovski@outlook.com,+389 70 380 324,Ohrid,Negotiation,Referral,470584,2024-12-28
+95,Biljana,Naumovski,Илинден груп,HR Director,biljana.naumovski@mk,+389 77 308 999,Bitola,Prospect,LinkedIn,427770,2024-03-20
+96,Marija,Dimitrovski,Работилница,COO,marija.dimitrovski@mk,+389 72 114 838,Kumanovo,Closed Won,Email campaign,1729185,2023-06-18
+97,Sara,Atanasovska,Работилница,Procurement Manager,sara.atanasovska@yahoo.com,+389 78 958 262,Bitola,Prospect,Email campaign,483916,2024-06-12
+98,Luka,Stojanovska,Охис,CFO,luka.stojanovska@gmail.com,+389 76 329 774,Veles,Qualified,Email campaign,1949764,2024-03-29
+99,Stefan,Jovanovska,Работилница,Marketing Director,stefan.jovanovska@gmail.com,+389 72 956 557,Stip,Qualified,Website,1884419,2024-08-19
+100,Vasko,Velkovska,Работилница,Marketing Director,vasko.velkovska@outlook.com,+389 74 432 661,Ohrid,Prospect,Website,1726404,2024-11-12
+101,David,Jovanovska,Тутунски комбинат,Operations Manager,david.jovanovska@yahoo.com,+389 74 328 770,Kumanovo,Closed Won,Email campaign,246273,2023-07-22
+102,Stefan,Ivanovska,Витаминка,Operations Manager,stefan.ivanovska@outlook.com,+389 76 217 139,Kocani,Qualified,LinkedIn,1428865,2023-08-04
+103,Petar,Nikolovski,Макпетрол,HR Director,petar.nikolovski@outlook.com,+389 70 868 900,Prilep,Negotiation,LinkedIn,470499,2024-05-11
+104,Vesna,Mitrevska,Илинден груп,COO,vesna.mitrevska@company.mk,+389 71 306 243,Strumica,Negotiation,Referral,1660138,2023-08-21
+105,Nina,Mitrevska,Alkaloid AD,COO,nina.mitrevska@company.mk,+389 71 101 452,Skopje,Prospect,Website,1426847,2023-11-04
+106,Elena,Georgievski,Тутунски комбинат,HR Director,elena.georgievski@mk,+389 73 437 860,Bitola,Qualified,Website,279948,2023-11-02
+107,Lea,Velkovska,Скопски пазар,CFO,lea.velkovska@company.mk,+389 71 906 265,Skopje,Closed Won,Cold call,1017619,2023-02-06
+108,Marija,Trajkovski,Илинден груп,CFO,marija.trajkovski@mk,+389 72 525 691,Tetovo,Qualified,LinkedIn,835829,2024-11-10
+109,Tamara,Ristovska,Alkaloid AD,CFO,tamara.ristovska@outlook.com,+389 70 962 760,Bitola,Negotiation,Referral,362553,2023-09-25
+110,Ana,Todorovska,Работилница,Marketing Director,ana.todorovska@mk,+389 74 648 654,Tetovo,Lead,Referral,1031076,2023-09-09
+111,Goran,Velkovska,Alkaloid AD,Business Developer,goran.velkovska@outlook.com,+389 75 302 390,Ohrid,Negotiation,Trade fair,476682,2023-05-11
+112,Lea,Velkovska,Бетон,Sales Manager,lea.velkovska@gmail.com,+389 70 208 154,Ohrid,Negotiation,Email campaign,1246239,2023-08-04
+113,Nikola,Ristovska,Витаминка,Procurement Manager,nikola.ristovska@gmail.com,+389 76 502 739,Bitola,Closed Won,LinkedIn,662279,2024-08-06
+114,Nikola,Atanasovska,Илинден груп,Sales Manager,nikola.atanasovska@yahoo.com,+389 73 709 893,Ohrid,Closed Won,Email campaign,1767870,2023-03-05
+115,Nikola,Hristovska,Тутунски комбинат,CFO,nikola.hristovska@gmail.com,+389 73 733 891,Stip,Closed Lost,Website,1758436,2023-11-07
+116,Nikola,Micevski,Илинден груп,Marketing Director,nikola.micevski@gmail.com,+389 75 521 905,Tetovo,Negotiation,LinkedIn,234650,2023-09-08
+117,Lea,Trajkovski,Alkaloid AD,Marketing Director,lea.trajkovski@yahoo.com,+389 75 888 243,Stip,Prospect,Website,1989652,2023-08-13
+118,Vasko,Nikolovski,Alkaloid AD,HR Director,vasko.nikolovski@gmail.com,+389 77 638 897,Bitola,Qualified,LinkedIn,1625928,2024-09-09
+119,Ivan,Jakimovski,Alkaloid AD,IT Manager,ivan.jakimovski@mk,+389 71 766 834,Kumanovo,Qualified,Trade fair,390215,2024-05-19
+120,Stefan,Kostovski,Работилница,Procurement Manager,stefan.kostovski@gmail.com,+389 77 952 907,Veles,Closed Lost,Trade fair,395452,2024-03-21
+121,Elena,Georgievski,Тутунски комбинат,HR Director,elena.georgievski@mk,+389 73 437 860,Bitola,Qualified,Website,279948,2023-11-02
+122,Vesna,Nikolovski,Охис,Marketing Director,vesna.nikolovski@mk,+389 74 732 899,Veles,Qualified,LinkedIn,1554505,2024-03-29
+123,David,Jovanovska,Тутунски комбинат,Operations Manager,david.jovanovska@yahoo.com,+389 74 328 770,Kumanovo,Closed Won,Email campaign,246273,2023-07-22
+124,Lea,Velkovska,Бетон,Sales Manager,lea.velkovska@gmail.com,+389 70 208 154,Ohrid,Negotiation,Email campaign,1246239,2023-08-04
+125,Sara,Atanasovska,Бетон,Marketing Director,sara.atanasovska@company.mk,+389 78 215 642,Stip,Qualified,Cold call,1976635,2023-03-21
+126,Kristina,Georgievski,Работилница,IT Manager,kristina.georgievski@company.mk,+389 73 458 993,Skopje,Closed Won,Email campaign,901364,2023-12-09
+127,Marija,Dimitrovski,Работилница,COO,marija.dimitrovski@mk,+389 72 114 838,Kumanovo,Closed Won,Email campaign,1729185,2023-06-18
+128,Petar,Andonovski,Бетон,Marketing Director,petar.andonovski@outlook.com,+389 73 789 276,Skopje,Prospect,Email campaign,1015316,2023-07-01
+129,Kristina,Velkovska,Тутунски комбинат,Operations Manager,kristina.velkovska@outlook.com,+389 76 532 425,Veles,Closed Won,Cold call,853158,2023-06-04
+130,Stefan,Hristovska,Охис,COO,stefan.hristovska@outlook.com,+389 71 781 308,Veles,Qualified,LinkedIn,217644,2024-04-01
+131,Goran,Ristovska,Макпетрол,Business Developer,goran.ristovska@outlook.com,+389 75 361 347,Kumanovo,Qualified,Cold call,241530,2024-06-21
+132,Marija,Hristovska,Витаминка,Business Developer,marija.hristovska@mk,+389 72 390 173,Veles,Closed Lost,LinkedIn,1129240,2024-12-28
+133,Boris,Petrovski,Тутунски комбинат,CFO,boris.petrovski9@outlook.com,+389 79 848 768,Bitola,Closed Won,Referral,1419593,2024-04-13
+134,David,Jovanovska,Тутунски комбинат,Operations Manager,david.jovanovska1@yahoo.com,+389 74 328 770,Kumanovo,Prospect,Email campaign,246273,2024-05-19
+135,Petar,Nikolovski,Макпетрол,HR Director,petar.nikolovski7@outlook.com,+389 70 868 900,Prilep,Negotiation,LinkedIn,470499,2024-11-10
+136,Simon,Jakimovski,Alkaloid AD,COO,simon.jakimovski6@mk,+389 77 262 809,Kocani,Closed Lost,Cold call,530686,2024-11-30
+137,Sara,Atanasovska,Работилница,Procurement Manager,sara.atanasovska2@yahoo.com,+389 78 958 262,Bitola,Negotiation,Email campaign,483916,2024-02-20
+138,Marija,Trajkovski,Илинден груп,CFO,marija.trajkovski6@mk,+389 72 525 691,Tetovo,Prospect,LinkedIn,835829,2024-10-30
+139,Tamara,Ristovska,Alkaloid AD,CFO,tamara.ristovska7@outlook.com,+389 70 962 760,Bitola,Closed Lost,Referral,362553,2024-09-01
+140,Aleksandar,Naumovski,Скопски пазар,CFO,aleksandar.naumovski5@gmail.com,+389 77 213 175,Prilep,Qualified,Website,365086,2023-01-05
+141,Vesna,Atanasovska,Alkaloid AD,Operations Manager,vesna.atanasovska1@yahoo.com,+389 79 996 356,Kumanovo,Negotiation,Email campaign,1646863,2024-09-10
+142,Marija,Petrovski,Работилница,COO,marija.petrovski7@yahoo.com,+389 77 407 223,Strumica,Lead,Website,943335,2024-05-01

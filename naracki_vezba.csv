@@ -1,0 +1,193 @@
+﻿ime,prezime,email,grad,prodavnica,kategorija,kolicina,cena_po_proizvod,vkupna_suma,nacin_na_plakanje,status,ocenka,datum_naracka
+Vasko,Micevski,vasko.micevski@outlook.com,Bitola,Ideal,Igrachki,4,13193.06,,Kartichka,Vraten,4,10/9/23
+Vasko,Micevski,vasko.micevski@outlook.com,Prilep,Rabotilnica,Igrachki,5,13309.96,66549.8,Online,Vo obrabotka,3,12/23/24
+Sara,Todorovska,sara.todorovska@outlook.com,Prilep,Ramstore,Avto oprema,7,12648.88,88542.16,Online,Isporachen,2,1/15/23
+Mihaela,Atanasovska,mihaela.atanasovska@yahoo.com,Prilep,Vero,Obleka,2,4730.63,9461.26,Na raten,Vraten,2,2/4/24
+Lea,Dimitrovski,lea.dimitrovski@gmail.com,Stip,Tinex,Namestaj,3,8311.15,24933.45,Kartichka,Otkazan,,4/20/23
+Petar,Ivanovska,petar.ivanovska@yahoo.com,Veles,Aman,Sport,7,2437.58,17063.06,Kartichka,Isporachen,,8/22/24
+Sara,Micevski,,Skopje,Neptun,Sport,2,2205.18,4410.36,Online,Vraten,,1/29/23
+Ivan,Andonovski,ivan.andonovski@gmail.com,Stip,Tinex,Avto oprema,3,2502.16,7506.48,Na raten,Otkazan,2,1/11/24
+Elena,Todorovska,elena.todorovska@yahoo.com,Bitola,Vero,Igrachki,9,13077.57,117698.13,Na raten,Vraten,,2/6/23
+Goran,Hristovska,goran.hristovska@outlook.com,Skopje,Tinex,Kozmetika,10,3929.02,39290.2,Kesh,Vo isporaka,,1/21/24
+Ivan,Panovska,,Veles,Aman,Avto oprema,5,14556.27,72781.35,Kesh,Vraten,,11/13/23
+Aleksandar,Jakimovski,,Stip,Ramstore,Igrachki,10,,132663,Na raten,Vo obrabotka,,4/21/23
+Kristina,Panovska,kristina.panovska@yahoo.com,Prilep,Rabotilnica,Kuchni aparati,5,10882.04,,Online,Vo obrabotka,,2/14/23
+Trajan,Kostovski,trajan.kostovski@yahoo.com,Bitola,Aman,Kozmetika,3,1701.02,5103.06,Na raten,Vraten,,10/29/23
+Tamara,Velkovska,tamara.velkovska@gmail.com,Skopje,Vero,Avto oprema,8,4200.18,33601.44,Kartichka,Vraten,4,2/9/24
+Ana,Blazevski,,Kocani,DM,Namestaj,8,14219.29,113754.32,Online,Isporachen,5,8/2/23
+Ognen,Nikolovski,,Bitola,Ramstore,Obleka,10,11510,115100,Kesh,Vo isporaka,4,5/12/24
+Mihaela,Nikolovski,mihaela.nikolovski@gmail.com,Prilep,Rabotilnica,Hrana i pijaloci,3,2680.33,8040.99,Kartichka,Isporachen,4,8/2/23
+Lea,Hristovska,lea.hristovska@outlook.com,Bitola,Neptun,Namestaj,3,3001.33,9003.99,Kartichka,Isporachen,2,1/26/24
+Tamara,Velkovska,tamara.velkovska@outlook.com,Prilep,DM,Elektronika,6,2624.6,15747.6,Kesh,Otkazan,2,3/5/23
+Trajan,Jakimovski,,Strumica,Technomarket,Avto oprema,8,3727.03,29816.24,Kartichka,Vo isporaka,2,9/29/24
+Vesna,Velkovska,vesna.velkovska@gmail.com,Stip,Neptun,Hrana i pijaloci,9,867.91,7811.19,,Vo obrabotka,5,5/23/24
+Boris,Andonovski,,Tetovo,Tinex,Kuchni aparati,7,3830.79,26815.53,Online,Isporachen,3,3/22/23
+Kristina,Panovska,kristina.panovska@yahoo.com,Prilep,Rabotilnica,Kuchni aparati,5,10882.04,,Online,Vo obrabotka,,2/14/23
+Stefan,Georgievski,stefan.georgievski@yahoo.com,Ohrid,Ideal,Kozmetika,6,5838.11,35028.66,Online,Vo isporaka,,12/16/23
+Mihaela,Nikolovski,mihaela.nikolovski@gmail.com,Prilep,Rabotilnica,Hrana i pijaloci,3,2680.33,8040.99,Kartichka,Isporachen,4,8/2/23
+Marija,Andonovski,marija.andonovski@gmail.com,Prilep,Technomarket,Namestaj,3,2342.54,7027.62,,Vo obrabotka,3,8/1/24
+Petar,Ristovska,petar.ristovska@gmail.com,Tetovo,Rabotilnica,Obleka,1,10116.81,10116.81,Online,Vo isporaka,1,6/23/24
+Simon,Stefanovska,simon.stefanovska@yahoo.com,Prilep,Aman,Obleka,6,10007.14,60042.84,Na raten,Vraten,,8/30/23
+Simon,Angelovska,simon.angelovska@outlook.com,Tetovo,Ramstore,Kozmetika,5,,44610.2,Online,Vo obrabotka,,5/9/23
+Nina,Micevski,nina.micevski@gmail.com,Skopje,Neptun,Igrachki,5,1809.84,9049.2,Online,Isporachen,2,5/27/24
+Kristina,Ilievski,kristina.ilievski@gmail.com,Prilep,Ramstore,Igrachki,8,8067.46,64539.68,Kesh,Vo obrabotka,,3/6/23
+Sara,Todorovska,sara.todorovska@gmail.com,Tetovo,Neptun,Sport,9,6833.59,61502.31,Online,Vo isporaka,,11/5/24
+Simon,Ristovska,simon.ristovska@yahoo.com,Prilep,Vero,Knigi,4,8467.42,33869.68,Kartichka,Vo isporaka,3,5/11/23
+Ognen,Naumovski,,Kocani,Neptun,Hrana i pijaloci,8,3615.18,28921.44,Online,Otkazan,,5/8/23
+Petar,Ivanovska,petar.ivanovska@yahoo.com,Veles,DM,Sport,7,2437.58,17063.06,Kartichka,Vraten,,5/11/24
+Trajan,Ilievski,,Kumanovo,Bingo,Elektronika,10,13599.89,135998.9,Na raten,Vo isporaka,1,7/3/23
+Ana,Hristovska,ana.hristovska@gmail.com,Prilep,Rabotilnica,Avto oprema,3,12555.8,,Na raten,Vo obrabotka,,5/12/23
+Sara,Angelovska,sara.angelovska@gmail.com,Tetovo,Neptun,Igrachki,1,5449.76,5449.76,Online,Otkazan,2,7/17/23
+Goran,Micevski,goran.micevski@gmail.com,Stip,Ramstore,Igrachki,1,14346.83,14346.83,Na raten,Vraten,,9/18/24
+Ana,Blazevski,,Kocani,Aman,Namestaj,8,14219.29,113754.32,Online,Otkazan,5,9/19/23
+Biljana,Dimitrovski,biljana.dimitrovski@gmail.com,Kumanovo,Ideal,Elektronika,9,584.58,5261.22,Online,Otkazan,2,12/6/23
+Elena,Jovanovska,elena.jovanovska@outlook.com,Kumanovo,Rabotilnica,Kuchni aparati,2,14189,28378,Kartichka,Vraten,2,12/13/23
+Petar,Blazevski,petar.blazevski@outlook.com,Tetovo,DM,Kozmetika,8,3293.98,26351.84,Kartichka,Vo isporaka,1,12/19/24
+Lea,Blazevski,lea.blazevski@yahoo.com,Tetovo,Ideal,Namestaj,10,8494.65,84946.5,Na raten,Vo obrabotka,,11/18/23
+Metodi,Mitrevska,metodi.mitrevska@outlook.com,,Bingo,Hrana i pijaloci,4,9668.21,38672.84,Kesh,Vo obrabotka,,3/14/23
+Snezana,Panovska,snezana.panovska@gmail.com,Prilep,Neptun,Kozmetika,8,3021.43,24171.44,Na raten,Otkazan,3,2/17/23
+Sara,Georgievski,,,Tinex,Elektronika,2,9313.79,18627.58,Na raten,Vo obrabotka,,11/20/24
+Elena,Stojanovska,elena.stojanovska@yahoo.com,Ohrid,Aman,Obleka,6,11269.76,67618.56,Kesh,Otkazan,,9/10/24
+Luka,Todorovska,luka.todorovska@yahoo.com,Kocani,Neptun,Hrana i pijaloci,10,2323.21,23232.1,Online,Vo obrabotka,,10/21/24
+Riste,Hristovska,riste.hristovska@gmail.com,Kocani,Aman,Elektronika,8,12406.54,99252.32,Kartichka,Vo isporaka,3,1/4/23
+Lea,Panovska,lea.panovska@gmail.com,Kumanovo,Ideal,Kozmetika,5,7742.27,38711.35,Kartichka,Otkazan,,4/14/24
+Sara,Kostovski,sara.kostovski@yahoo.com,Veles,Bingo,Elektronika,10,5363.19,,Online,Otkazan,4,1/21/23
+Elena,Jovanovska,elena.jovanovska@outlook.com,Kumanovo,Rabotilnica,Kuchni aparati,2,14189,28378,Kartichka,Vraten,2,12/13/23
+Luka,Stefanovska,luka.stefanovska@gmail.com,Stip,Neptun,Obleka,1,,14224.18,Kesh,Vo obrabotka,1,3/13/23
+Sara,Jovanovska,sara.jovanovska@outlook.com,Prilep,Aman,Hrana i pijaloci,1,10285.4,10285.4,Kesh,Vraten,,8/1/24
+Ognen,Panovska,,Stip,Vero,Igrachki,8,9967.94,79743.52,Online,Vraten,,7/11/23
+Tamara,Naumovski,tamara.naumovski@gmail.com,Strumica,Ramstore,Hrana i pijaloci,5,3014.19,15070.95,Kartichka,Vo obrabotka,4,6/21/23
+Marija,Micevski,,Veles,Ramstore,Igrachki,10,,19331.2,Na raten,Isporachen,5,5/3/23
+Metodi,Stojanovska,metodi.stojanovska@outlook.com,Skopje,Aman,Kozmetika,6,7566.64,45399.84,Kartichka,Vo isporaka,3,11/12/23
+Irena,Todorovska,irena.todorovska@outlook.com,Veles,Rabotilnica,Avto oprema,9,880.94,7928.46,Na raten,Vraten,,4/16/23
+Stefan,Velkovska,stefan.velkovska@yahoo.com,Stip,Vero,Igrachki,5,2362.72,11813.6,Online,Vo obrabotka,1,11/24/24
+Marija,Jovanovska,marija.jovanovska@yahoo.com,Skopje,Technomarket,Namestaj,10,5987.7,59877,Kesh,Vraten,4,3/30/23
+Goran,Panovska,,Tetovo,Tinex,Kozmetika,8,10152.51,81220.08,Kartichka,Vo isporaka,,10/5/23
+Ognen,Panovska,ognen.panovska@outlook.com,Bitola,Tinex,Sport,8,377.33,3018.64,,Isporachen,2,10/9/24
+Ivan,Ivanovska,ivan.ivanovska@gmail.com,Prilep,Vero,Igrachki,3,12589.2,37767.6,Kartichka,Otkazan,,5/31/23
+Sara,Naumovski,sara.naumovski@outlook.com,Bitola,Technomarket,Sport,4,14778.32,59113.28,Kesh,Vo isporaka,3,1/1/23
+Snezana,Stojanovska,,Ohrid,Ramstore,Igrachki,10,,13042.2,Na raten,Vraten,,11/4/23
+Simon,Trajkovski,simon.trajkovski@outlook.com,Tetovo,Tinex,Igrachki,5,6411.13,32055.65,Kesh,Otkazan,,10/16/23
+Viktorija,Dimitrovski,,Prilep,DM,Kuchni aparati,7,4831.11,33817.77,Na raten,Isporachen,,4/16/24
+Boris,Jakimovski,boris.jakimovski@outlook.com,Kocani,Rabotilnica,Kuchni aparati,9,13074.57,,,Isporachen,1,4/9/24
+Snezana,Stojanovska,,Ohrid,Ramstore,Igrachki,10,,13042.2,Na raten,Vraten,,11/4/23
+Metodi,Dimitrovski,,Ohrid,DM,Sport,2,1682.62,3365.24,Na raten,Vo isporaka,,4/17/23
+Kristina,Jovanovska,kristina.jovanovska@yahoo.com,Kumanovo,Rabotilnica,Obleka,6,198.24,1189.44,Online,Otkazan,,2/10/24
+Marija,Stefanovska,marija.stefanovska@yahoo.com,Ohrid,Technomarket,Kozmetika,8,4295.28,34362.24,Online,Vo obrabotka,1,11/16/24
+Snezana,Angelovska,snezana.angelovska@outlook.com,Veles,Ramstore,Obleka,6,12321.71,73930.26,Online,Vraten,,7/21/24
+Nina,Stefanovska,nina.stefanovska@gmail.com,Stip,Ideal,Igrachki,3,,14808.72,Kartichka,Isporachen,,5/16/24
+Stefan,Micevski,stefan.micevski@yahoo.com,Kumanovo,Aman,Hrana i pijaloci,5,3159.01,15795.05,Online,Otkazan,,1/16/24
+Metodi,Nikolovski,metodi.nikolovski@gmail.com,Veles,Ideal,Kozmetika,7,,13788.88,Kesh,Isporachen,,3/10/23
+Biljana,Naumovski,,Bitola,Tinex,Elektronika,5,14797.1,73985.5,,Isporachen,,2/23/23
+Tamara,Naumovski,tamara.naumovski@gmail.com,Strumica,Ramstore,Hrana i pijaloci,5,3014.19,15070.95,Kartichka,Vo obrabotka,4,6/21/23
+David,Mitrevska,david.mitrevska@yahoo.com,Skopje,Ramstore,Hrana i pijaloci,2,5511.24,,Na raten,Vo isporaka,1,8/20/24
+Mihaela,Angelovska,mihaela.angelovska@yahoo.com,,Technomarket,Avto oprema,1,11717.85,11717.85,Kesh,Otkazan,,6/15/24
+Nina,Petrovski,nina.petrovski@yahoo.com,Tetovo,Vero,Obleka,9,10784.63,97061.67,Kartichka,Otkazan,2,10/4/24
+Simon,Ivanovska,simon.ivanovska@gmail.com,Kumanovo,Aman,Kozmetika,4,12828.01,51312.04,Kartichka,Vraten,,8/20/24
+Viktorija,Trajkovski,viktorija.trajkovski@yahoo.com,Bitola,Tinex,Igrachki,10,9229.1,92291,Na raten,Isporachen,1,4/2/24
+Riste,Blazevski,riste.blazevski@yahoo.com,Bitola,Rabotilnica,Knigi,6,8021.59,48129.54,Kartichka,Isporachen,1,7/1/23
+Ana,Stefanovska,ana.stefanovska@outlook.com,Ohrid,Rabotilnica,Kozmetika,8,11428.94,91431.52,Kesh,Otkazan,,4/20/23
+Biljana,Blazevski,biljana.blazevski@yahoo.com,Strumica,Tinex,Namestaj,7,7759.12,54313.84,Kesh,Vraten,2,9/25/24
+Simon,Naumovski,simon.naumovski@yahoo.com,Kumanovo,DM,Namestaj,7,1150.86,8056.02,Na raten,Vo isporaka,,10/15/23
+Biljana,Mitrevska,,,Vero,Igrachki,3,10300.19,,,Isporachen,2,1/14/24
+Biljana,Velkovska,biljana.velkovska@gmail.com,Stip,Neptun,Kuchni aparati,6,14236.19,85417.14,,Vo obrabotka,1,3/1/24
+Elena,Blazevski,,,Bingo,Knigi,1,9115.68,9115.68,Kesh,Isporachen,1,4/23/24
+Sara,Naumovski,sara.naumovski@outlook.com,Bitola,Bingo,Sport,4,14778.32,59113.28,Kesh,Vo obrabotka,3,5/19/23
+Aleksandar,Ristovska,aleksandar.ristovska@yahoo.com,Kocani,Technomarket,Avto oprema,9,1984.4,17859.6,Kesh,Vo isporaka,2,8/10/23
+Biljana,Ivanovska,biljana.ivanovska@gmail.com,Skopje,Rabotilnica,Igrachki,4,1031.56,4126.24,Kesh,Vo obrabotka,,2/10/23
+Nikola,Panovska,nikola.panovska@outlook.com,Stip,Tinex,Kuchni aparati,5,,,Kesh,Isporachen,,9/1/23
+Biljana,Jovanovska,biljana.jovanovska@outlook.com,Veles,Aman,Hrana i pijaloci,3,3985.98,11957.94,Kesh,Otkazan,,3/11/24
+Kristina,Jakimovski,kristina.jakimovski@outlook.com,,Tinex,Kuchni aparati,7,10518.01,73626.07,Na raten,Vo obrabotka,,7/14/23
+Sara,Kostovski,sara.kostovski@yahoo.com,Veles,Ideal,Elektronika,10,5363.19,,Online,Isporachen,4,6/25/23
+Tamara,Velkovska,tamara.velkovska@gmail.com,Skopje,Technomarket,Avto oprema,8,4200.18,33601.44,Kartichka,Vo obrabotka,4,9/16/23
+Trajan,Petrovski,trajan.petrovski@outlook.com,Veles,Bingo,Avto oprema,5,2456.54,,Online,Isporachen,,3/3/24
+Metodi,Todorovska,metodi.todorovska@yahoo.com,Kumanovo,Vero,Avto oprema,2,,7536.92,Kartichka,Vo isporaka,,4/5/24
+Stefan,Blazevski,stefan.blazevski@yahoo.com,,Tinex,Hrana i pijaloci,9,4430.62,39875.58,Online,Vraten,1,11/12/24
+Luka,Andonovski,luka.andonovski@gmail.com,Kumanovo,Vero,Elektronika,7,,55136.83,Na raten,Vo isporaka,,11/10/23
+Riste,Blazevski,riste.blazevski@yahoo.com,Bitola,Ideal,Knigi,6,8021.59,48129.54,Kartichka,Vo obrabotka,1,4/2/23
+Tamara,Todorovska,,Strumica,Tinex,Igrachki,4,9664.46,38657.84,Na raten,Vo isporaka,4,6/17/24
+Metodi,Ristovska,metodi.ristovska@gmail.com,Prilep,Ramstore,Avto oprema,7,,38049.48,Kesh,Otkazan,3,7/29/24
+Irena,Nikolovski,irena.nikolovski@outlook.com,Bitola,Rabotilnica,Namestaj,3,9257.78,27773.34,Online,Vo isporaka,3,9/28/23
+Viktorija,Velkovska,,Prilep,Ramstore,Igrachki,10,14219.23,142192.3,Na raten,Vo isporaka,,10/27/24
+Aleksandar,Petrovski,aleksandar.petrovski@outlook.com,Bitola,Rabotilnica,Elektronika,9,2014.46,18130.14,Online,Isporachen,4,8/17/24
+Goran,Jakimovski,goran.jakimovski@yahoo.com,Kumanovo,Tinex,Namestaj,9,10388.79,93499.11,Kartichka,Isporachen,,12/28/24
+Simon,Panovska,simon.panovska@yahoo.com,,Aman,Namestaj,4,,27361.24,Kesh,Vo obrabotka,5,11/2/23
+Petar,Stojanovska,petar.stojanovska@yahoo.com,Bitola,Rabotilnica,Avto oprema,9,11816.61,,Kartichka,Vo isporaka,5,4/23/24
+Stefan,Velkovska,stefan.velkovska@yahoo.com,Stip,Aman,Igrachki,5,2362.72,11813.6,Online,Otkazan,1,3/30/23
+Ognen,Jakimovski,ognen.jakimovski@yahoo.com,Strumica,Ideal,Sport,4,,54315.4,,Vo isporaka,1,3/16/23
+Trajan,Trajkovski,trajan.trajkovski@outlook.com,,Aman,Igrachki,3,12000.7,36002.1,Online,Isporachen,3,4/21/24
+Tamara,Todorovska,,Strumica,Ideal,Igrachki,4,9664.46,38657.84,Na raten,Isporachen,4,11/21/23
+Aleksandar,Jakimovski,,Stip,Ramstore,Igrachki,10,,132663,Na raten,Vo obrabotka,,4/21/23
+Sara,Micevski,,Skopje,Tinex,Sport,2,2205.18,4410.36,Online,Vraten,,7/30/23
+Luka,Ilievski,,,Technomarket,Avto oprema,1,1336.86,1336.86,Kesh,Isporachen,3,5/30/23
+Boris,Georgievski,boris.georgievski@gmail.com,Tetovo,Technomarket,Namestaj,9,7822.8,70405.2,Na raten,Vo obrabotka,,11/16/24
+Nikola,Stefanovska,nikola.stefanovska@yahoo.com,Kumanovo,Neptun,Elektronika,7,14004.72,98033.04,Kartichka,Vo obrabotka,,5/26/23
+Goran,Blazevski,goran.blazevski@gmail.com,Skopje,Technomarket,Namestaj,1,14376.12,14376.12,Online,Vo isporaka,4,12/20/23
+Vesna,Stefanovska,vesna.stefanovska@outlook.com,Tetovo,Neptun,Avto oprema,5,10692.32,53461.6,Kesh,Vo isporaka,1,6/8/24
+Trajan,Mitrevska,trajan.mitrevska@outlook.com,Prilep,Technomarket,Elektronika,2,11499.08,22998.16,Na raten,Vo obrabotka,,12/31/24
+Lea,Ristovska,lea.ristovska@yahoo.com,Strumica,Rabotilnica,Igrachki,1,12009.74,12009.74,,Isporachen,,5/18/24
+Ivan,Dimitrovski,ivan.dimitrovski@yahoo.com,Strumica,Neptun,Elektronika,7,11876.46,83135.22,Online,Vraten,1,2/14/24
+Marija,Nikolovski,marija.nikolovski@gmail.com,Veles,Aman,Kozmetika,8,7843.51,62748.08,Online,Vraten,2,7/25/24
+Ana,Stefanovska,ana.stefanovska@gmail.com,Prilep,Ideal,Avto oprema,10,10530.27,105302.7,Na raten,Vo isporaka,1,1/11/24
+Sara,Hristovska,sara.hristovska@gmail.com,Skopje,Aman,Igrachki,4,13723.87,54895.48,Kartichka,Isporachen,4,1/13/24
+Boris,Ilievski,,Veles,DM,Obleka,5,6930.38,34651.9,Na raten,Vraten,,8/26/24
+Lea,Micevski,lea.micevski@outlook.com,Stip,Rabotilnica,Knigi,10,9599.04,95990.4,Kesh,Vo obrabotka,5,9/4/23
+Goran,Ristovska,goran.ristovska@gmail.com,Veles,Tinex,Knigi,9,2452.2,22069.8,Kartichka,Otkazan,,9/27/24
+Metodi,Dimitrovski,,Ohrid,DM,Sport,2,1682.62,3365.24,Na raten,Vo isporaka,,4/17/23
+Kristina,Dimitrovski,kristina.dimitrovski@gmail.com,,Neptun,Avto oprema,7,4651.94,32563.58,Kesh,Isporachen,3,12/6/23
+Goran,Dimitrovski,,Ohrid,Bingo,Igrachki,6,13043.45,78260.7,Kartichka,Otkazan,5,2/9/23
+Petar,Stojanovska,petar.stojanovska@yahoo.com,Bitola,Ideal,Avto oprema,9,11816.61,,Kartichka,Vo isporaka,5,5/15/24
+Mihaela,Angelovska,mihaela.angelovska@gmail.com,Strumica,Bingo,Elektronika,6,7767.13,46602.78,Kesh,Vo obrabotka,,11/25/24
+Vasko,Stefanovska,vasko.stefanovska@yahoo.com,Skopje,Aman,Elektronika,3,4577.62,13732.86,Kesh,Isporachen,,5/27/24
+Viktorija,Micevski,viktorija.micevski@yahoo.com,Veles,Neptun,Igrachki,2,5593.9,11187.8,Na raten,Vo isporaka,,7/2/23
+Boris,Hristovska,boris.hristovska@outlook.com,Ohrid,Bingo,Hrana i pijaloci,6,7245.13,43470.78,Na raten,Vo obrabotka,3,10/1/23
+Irena,Ilievski,irena.ilievski@gmail.com,Ohrid,Ramstore,Hrana i pijaloci,1,2525.95,2525.95,Kesh,Isporachen,4,2/26/23
+Sonja,Kostovski,,,Vero,Kuchni aparati,4,11141.19,44564.76,Na raten,Vraten,4,9/22/24
+Kristina,Trajkovski,kristina.trajkovski@yahoo.com,Veles,Rabotilnica,Hrana i pijaloci,1,1812.23,1812.23,Kesh,Vo obrabotka,5,11/12/23
+Trajan,Trajkovski,trajan.trajkovski@yahoo.com,Kumanovo,Rabotilnica,Namestaj,1,,,Kesh,Isporachen,1,9/4/23
+Metodi,Jovanovska,metodi.jovanovska@outlook.com,Bitola,Vero,Avto oprema,2,10236.74,20473.48,Na raten,Isporachen,,4/28/24
+Lea,Todorovska,lea.todorovska@outlook.com,Prilep,Ramstore,Sport,5,10437.65,,,Isporachen,,1/1/23
+Trajan,Stefanovska,trajan.stefanovska@outlook.com,Bitola,DM,Kozmetika,6,2458.68,14752.08,Kesh,Isporachen,3,2/2/24
+Irena,Georgievski,,Tetovo,Aman,Namestaj,2,5433.69,10867.38,Online,Otkazan,1,11/3/23
+Marija,Dimitrovski,marija.dimitrovski@yahoo.com,Kumanovo,Tinex,Obleka,2,,7814.32,Online,Vraten,2,4/29/24
+Mihaela,Kostovski,,Veles,Rabotilnica,Avto oprema,8,8317.89,66543.12,Kesh,Vo obrabotka,2,12/19/24
+Trajan,Dimitrovski,,Ohrid,Ideal,Sport,10,5578.06,55780.6,Na raten,Isporachen,4,7/1/23
+Kristina,Ivanovska,,Veles,Rabotilnica,Knigi,3,8287.36,24862.08,Kartichka,Otkazan,,6/11/24
+David,Trajkovski,,Tetovo,Aman,Kozmetika,5,11235.28,56176.4,Na raten,Vo isporaka,5,10/1/24
+Goran,Ilievski,,Kocani,DM,Kozmetika,4,10338.9,41355.6,Na raten,Vo isporaka,,4/5/24
+Tamara,Todorovska,,Strumica,Ideal,Igrachki,4,9664.46,38657.84,Na raten,Isporachen,4,11/21/23
+Marija,Micevski,marija.micevski@gmail.com,Ohrid,Ideal,Kuchni aparati,7,2591.38,18139.66,Na raten,Vraten,2,9/23/23
+Boris,Nikolovski,boris.nikolovski@yahoo.com,Veles,Rabotilnica,Elektronika,3,13485.97,40457.91,Kesh,Vo isporaka,,4/24/24
+Tamara,Todorovska,tamara.todorovska@gmail.com,Tetovo,Tinex,Knigi,1,5850.57,5850.57,Online,Vraten,5,10/10/23
+Ana,Hristovska,ana.hristovska@yahoo.com,Strumica,Ramstore,Elektronika,5,14199.99,70999.95,Kartichka,Vo obrabotka,1,6/23/24
+Goran,Panovska,,Tetovo,Tinex,Kozmetika,8,10152.51,81220.08,Kartichka,Vo isporaka,,10/5/23
+Trajan,Stefanovska,trajan.stefanovska@gmail.com,Kumanovo,Technomarket,Obleka,9,3750.22,33751.98,Kesh,Isporachen,3,7/2/23
+Aleksandar,Naumovski,aleksandar.naumovski@outlook.com,Tetovo,Ideal,Obleka,8,8632.01,69056.08,Kartichka,Vo obrabotka,,12/23/24
+Biljana,Kostovski,biljana.kostovski@outlook.com,Kumanovo,Neptun,Hrana i pijaloci,5,5432.7,27163.5,Kesh,Vraten,4,7/16/24
+Mihaela,Stojanovska,mihaela.stojanovska@outlook.com,Stip,Tinex,Kuchni aparati,1,3743.19,3743.19,Online,Vo obrabotka,5,1/30/23
+Aleksandar,Petrovski,aleksandar.petrovski@outlook.com,Bitola,Rabotilnica,Elektronika,9,2014.46,18130.14,Online,Isporachen,4,8/17/24
+Irena,Stefanovska,irena.stefanovska@gmail.com,Prilep,Ideal,Kozmetika,2,12614.1,25228.2,,Vo obrabotka,,2/18/23
+Trajan,Andonovski,trajan.andonovski@yahoo.com,Veles,DM,Igrachki,1,5952.86,5952.86,Kesh,Vo obrabotka,2,7/31/24
+Ana,Georgievski,,Ohrid,Vero,Namestaj,9,9769.54,87925.86,Kartichka,Otkazan,2,2/21/23
+Boris,Georgievski,boris.georgievski@gmail.com,Tetovo,Vero,Namestaj,9,7822.8,70405.2,Na raten,Vo obrabotka,,3/1/24
+Tamara,Velkovska,tamara.velkovska@outlook.com,Prilep,Rabotilnica,Elektronika,6,2624.6,15747.6,Kesh,Isporachen,2,9/12/23
+Mihaela,Stojanovska,mihaela.stojanovska@yahoo.com,Skopje,Aman,Hrana i pijaloci,10,,110698.4,Kartichka,Vraten,5,12/31/23
+Simon,Kostovski,simon.kostovski@gmail.com,Strumica,Aman,Igrachki,7,13475.28,94326.96,Online,Vraten,,7/28/23
+Ognen,Ivanovska,ognen.ivanovska@yahoo.com,Veles,Aman,Obleka,10,10819.12,108191.2,Kartichka,Vraten,,2/24/24
+Simon,Jovanovska,simon.jovanovska@gmail.com,Veles,Rabotilnica,Sport,10,11628.26,116282.6,,Vraten,3,10/7/23
+Vesna,Mitrevska,vesna.mitrevska@yahoo.com,Kumanovo,Rabotilnica,Kuchni aparati,8,11617.46,92939.68,Kesh,Vo isporaka,,9/23/23
+Marija,Mitrevska,,Ohrid,DM,Kuchni aparati,6,12352.67,74116.02,Kesh,Vraten,5,3/1/24
+Sonja,Stefanovska,,Kocani,DM,Elektronika,6,4284.5,25707,Online,Isporachen,1,9/24/24
+Nina,Todorovska,nina.todorovska@gmail.com,Kocani,Technomarket,Kozmetika,10,5987.32,59873.2,Kartichka,Vo isporaka,5,2/23/23
+Biljana,Blazevski,biljana.blazevski@outlook.com,Veles,Technomarket,Namestaj,2,8041.56,16083.12,Kartichka,Otkazan,,11/2/24
+Vesna,Angelovska,vesna.angelovska@yahoo.com,Veles,Rabotilnica,Knigi,7,4032.58,28228.06,Na raten,Vo isporaka,,7/3/24
+Nikola,Nikolovski,nikola.nikolovski@yahoo.com,Skopje,DM,Elektronika,5,2977.87,14889.35,Na raten,Vo isporaka,1,2/4/24
+Trajan,Angelovska,trajan.angelovska@gmail.com,Veles,Bingo,Sport,9,7278,65502,Kartichka,Isporachen,1,11/18/23
+Vesna,Ilievski,vesna.ilievski@yahoo.com,Stip,Tinex,Hrana i pijaloci,2,5612.77,,Na raten,Vraten,5,9/6/24
+Petar,Andonovski,,Veles,DM,Obleka,5,6815.23,34076.15,Na raten,Isporachen,,1/11/24
+Ognen,Ristovska,,,Aman,Hrana i pijaloci,3,7339.97,22019.91,Kesh,Vo obrabotka,2,9/30/24
+Kristina,Trajkovski,kristina.trajkovski@gmail.com,Ohrid,Neptun,Namestaj,5,317.59,1587.95,Kartichka,Isporachen,1,11/2/24
+Elena,Ivanovska,,Kocani,Ramstore,Kuchni aparati,4,6011.1,24044.4,Na raten,Vo obrabotka,,4/13/23
+Elena,Trajkovski,elena.trajkovski@gmail.com,Veles,Technomarket,Kuchni aparati,6,6817.34,40904.04,Kartichka,Vo isporaka,,3/26/24
+Irena,Blazevski,irena.blazevski@yahoo.com,Kumanovo,Tinex,Kozmetika,1,1497.56,1497.56,Na raten,Isporachen,5,4/14/24
+Irena,Jovanovska,irena.jovanovska@yahoo.com,Prilep,Bingo,Kozmetika,2,8369.46,16738.92,Kartichka,Vo obrabotka,2,4/17/24

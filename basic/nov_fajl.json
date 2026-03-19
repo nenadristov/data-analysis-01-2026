@@ -1,0 +1,13 @@
+{
+    "ime": "Nenad",
+    "prezime": "Ristov",
+    "godini": 25,
+    "tel_broj": [
+        "070123456",
+        "071123456"
+    ],
+    "email": {
+        "sluzben": "mail@kompanija.com",
+        "privaten": "mail@example.com"
+    }
+}

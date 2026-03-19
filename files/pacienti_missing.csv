@@ -1,0 +1,151 @@
+﻿pacient_id,ime,prezime,vozrast,grad,telefon,krvna_grupa,dijagnoza,tezina_kg,lekar,osiguruvac,datum_pregled
+1,Boris,Dimitrovski,24,Veles,,A-,Tiroidna bolest,52.6,Dr. Petrov,,2022-04-29
+2,Sara,Jakimovski,25,Strumica,0748031986,,Hipertenzija,60.1,Dr. Nikolova,Makedonija osiguruvanje,2022-09-30
+3,Tamara,Stojanovska,26,,0766270514,A+,Srcev udar,82.6,Dr. Nikolova,Winner,2024-12-24
+4,Kristina,Trajkovski,61,Kumanovo,0788014936,O-,,61.5,Dr. Georgiev,Makedonija osiguruvanje,2022-08-30
+5,Biljana,Georgievski,62,Stip,0748954050,,Srcev udar,98.8,Dr. Ristova,Makedonija osiguruvanje,2022-07-11
+6,Vasko,Ilievski,20,Stip,0771989091,O-,Artritis,65.3,Dr. Nikolova,Eurolink,2022-08-28
+7,David,Velkovska,35,Prilep,0764871367,,Tiroidna bolest,60.6,Dr. Blazevski,Winner,2024-01-05
+8,Aleksandar,Dimitrovski,65,Veles,0777583025,AB-,Astma,77.9,Dr. Georgiev,Eurolink,2022-04-21
+9,Ana,Georgievski,24,Strumica,0751427833,A-,Hipertenzija,54.9,Dr. Georgiev,Triglav,2022-07-27
+10,Ana,Panovska,79,Kumanovo,0755441883,O-,Migrena,83.5,Dr. Petrov,Triglav,2022-07-29
+11,Nina,Petrovski,56,Kocani,0754737842,A-,Migrena,87.3,Dr. Georgiev,Croatia osiguruvanje,2022-12-09
+12,Biljana,Todorovska,47,Veles,0705687865,B-,Tiroidna bolest,83.1,Dr. Ristova,Croatia osiguruvanje,2022-03-01
+13,Tamara,Nikolovski,31,Ohrid,0771032016,B-,Holesterol,83.6,Dr. Nikolova,,2023-02-23
+14,Trajan,Andonovski,40,Kumanovo,,,Artritis,100.7,Dr. Petrov,Winner,2024-08-06
+15,Simon,Hristovska,62,Kumanovo,0702724228,B+,Tiroidna bolest,86.9,Dr. Georgiev,Triglav,2022-02-13
+16,Kristina,Trajkovski,59,Ohrid,0758686665,AB+,Tiroidna bolest,96.4,Dr. Ristova,Triglav,2022-05-05
+17,Petar,Petrovski,41,Kumanovo,0793018913,A+,Astma,89.0,Dr. Nikolova,Triglav,2024-08-27
+18,Sara,Andonovski,23,Prilep,0718436474,A-,Tiroidna bolest,72.8,Dr. Ristova,Eurolink,2022-02-27
+19,Petar,Todorovska,51,Kocani,0768417510,B-,Holesterol,72.1,Dr. Nikolova,Winner,2022-09-07
+20,Vasko,Jakimovski,36,Stip,0769174879,AB+,Astma,61.4,Dr. Ristova,Triglav,2022-07-12
+21,Tamara,Georgievski,64,Bitola,0707448231,A+,Artritis,73.2,Dr. Georgiev,,2024-06-21
+22,Ana,Nikolovski,52,Prilep,0747810674,A+,,,Dr. Blazevski,Triglav,2024-05-14
+23,Viktorija,Nikolovski,20,Prilep,0715436751,A-,Migrena,110.4,Dr. Petrov,Eurolink,2023-04-01
+24,Petar,Blazevski,32,Ohrid,0746117141,B+,Migrena,87.2,Dr. Petrov,Triglav,2023-02-18
+25,Marija,Petrovski,82,Skopje,0718250736,B-,Tiroidna bolest,96.0,Dr. Ristova,Triglav,2024-07-04
+26,Ivan,Blazevski,69,Tetovo,0748226629,,Hipertenzija,61.4,Dr. Nikolova,Makedonija osiguruvanje,2022-05-25
+27,Kristina,Jovanovska,41,,0756518465,B+,Migrena,118.1,Dr. Ristova,Makedonija osiguruvanje,2023-06-24
+28,David,Nikolovski,53,Kumanovo,0742505812,B-,Anemija,60.1,Dr. Georgiev,Makedonija osiguruvanje,2022-07-06
+29,Vesna,Dimitrovski,67,Strumica,0709606396,AB-,Holesterol,93.9,Dr. Nikolova,,2022-10-24
+30,Biljana,Petrovski,47,,0717318605,A-,Hipertenzija,108.5,Dr. Petrov,Triglav,2024-01-09
+31,Biljana,Nikolovski,29,Kocani,0734442978,A-,Holesterol,,Dr. Blazevski,Makedonija osiguruvanje,2023-06-28
+32,Marija,Hristovska,27,Ohrid,0709093676,B+,Artritis,54.2,Dr. Blazevski,Croatia osiguruvanje,2022-10-01
+33,Luka,Micevski,33,Kumanovo,0748700252,B-,Migrena,55.4,Dr. Petrov,Winner,2022-02-05
+34,Nikola,Naumovski,36,Bitola,0742890415,AB+,,,Dr. Nikolova,Eurolink,2024-11-07
+35,Luka,Ilievski,36,Prilep,0751029215,O+,,72.7,Dr. Ristova,Croatia osiguruvanje,2022-09-05
+36,Metodi,Angelovska,68,Bitola,0741809804,,Srcev udar,69.6,Dr. Petrov,Croatia osiguruvanje,2024-05-26
+37,Boris,Andonovski,72,Stip,0711830070,A+,Depresija,115.3,Dr. Georgiev,,2023-02-21
+38,Irena,Dimitrovski,78,Tetovo,0747815060,O+,Artritis,95.9,Dr. Blazevski,Croatia osiguruvanje,2023-06-08
+39,Ognen,Panovska,46,Kocani,0784228055,,Artritis,67.1,Dr. Ristova,Winner,2022-10-13
+40,Aleksandar,Ivanovska,67,Veles,0752041185,O+,Tiroidna bolest,84.9,Dr. Nikolova,Winner,2023-07-08
+41,Nikola,Kostovski,67,Ohrid,0721540956,O+,,79.8,Dr. Ristova,Croatia osiguruvanje,2022-02-14
+42,Nina,Trajkovski,75,,0782826877,B-,Dijabetes tip 2,115.9,Dr. Nikolova,Triglav,2022-11-08
+43,Biljana,Dimitrovski,22,,0712668406,AB+,Astma,54.9,Dr. Blazevski,Eurolink,2024-06-14
+44,Kristina,Micevski,58,Prilep,,B-,Holesterol,99.3,Dr. Georgiev,Triglav,2023-05-21
+45,Snezana,Stefanovska,47,Stip,0764323224,O-,Hipertenzija,50.5,Dr. Blazevski,,2024-01-13
+46,Ivan,Todorovska,46,,0794142594,AB+,Migrena,112.8,Dr. Petrov,,2024-10-12
+47,Aleksandar,Hristovska,71,,0752899274,A+,Hipertenzija,119.8,Dr. Nikolova,Winner,2024-07-09
+48,Snezana,Ivanovska,65,Veles,0715694372,AB-,Holesterol,55.7,Dr. Nikolova,Makedonija osiguruvanje,2022-01-06
+49,Kristina,Stefanovska,24,,,O-,Anemija,75.5,Dr. Blazevski,Eurolink,2024-07-03
+50,Marija,Micevski,25,Bitola,,AB+,Anemija,73.4,Dr. Petrov,Eurolink,2023-11-26
+51,Lea,Hristovska,21,Bitola,0748213164,,Dijabetes tip 2,107.0,Dr. Ristova,,2024-03-02
+52,Stefan,Hristovska,59,Ohrid,0784310342,,Holesterol,77.4,Dr. Blazevski,Eurolink,2022-06-11
+53,Viktorija,Stojanovska,51,Bitola,0773905677,A-,Anemija,66.4,Dr. Petrov,Winner,2024-10-17
+54,Ana,Mitrevska,53,Prilep,0775151171,AB+,,63.0,Dr. Blazevski,Croatia osiguruvanje,2023-02-12
+55,Sara,Trajkovski,47,Kocani,,A-,Holesterol,,Dr. Petrov,Makedonija osiguruvanje,2022-01-10
+56,Goran,Andonovski,65,Bitola,,B+,Holesterol,65.2,Dr. Georgiev,Croatia osiguruvanje,2022-01-13
+57,Ivan,Petrovski,70,Stip,,AB-,Astma,105.7,Dr. Georgiev,,2022-06-09
+58,Nikola,Jakimovski,68,Tetovo,0706240562,AB+,Depresija,102.2,Dr. Blazevski,,2024-05-05
+59,David,Ivanovska,44,Veles,0717815201,A+,Depresija,,Dr. Nikolova,,2022-08-21
+60,David,Nikolovski,65,Strumica,0783882079,,Astma,114.8,Dr. Blazevski,Croatia osiguruvanje,2022-11-28
+61,Marija,Panovska,24,Stip,0797786124,O+,Dijabetes tip 2,,Dr. Georgiev,Triglav,2023-03-31
+62,Tamara,Stojanovska,49,Tetovo,0717540371,B-,Hipertenzija,92.0,Dr. Georgiev,Makedonija osiguruvanje,2023-10-26
+63,Snezana,Angelovska,82,,0774946855,O-,Astma,81.3,Dr. Petrov,Makedonija osiguruvanje,2024-09-29
+64,Tamara,Stefanovska,29,Stip,0722379775,O-,Tiroidna bolest,114.5,Dr. Georgiev,,2022-03-25
+65,Biljana,Dimitrovski,26,Skopje,0724709891,A-,Anemija,54.6,Dr. Nikolova,Winner,2023-08-13
+66,Stefan,Kostovski,79,Kocani,0736353232,B-,Srcev udar,76.1,Dr. Blazevski,Eurolink,2024-11-02
+67,Biljana,Kostovski,85,Bitola,0792755044,A+,Artritis,67.6,Dr. Ristova,Eurolink,2024-12-03
+68,Stefan,Angelovska,28,,0749658834,O-,Anemija,67.8,Dr. Nikolova,Eurolink,2022-04-09
+69,Marija,Todorovska,55,Tetovo,,O+,Depresija,65.9,Dr. Georgiev,,2022-04-08
+70,Sara,Stefanovska,56,Strumica,0723260708,B+,Anemija,,Dr. Blazevski,Eurolink,2024-08-30
+71,Metodi,Ilievski,19,Prilep,0799683593,A+,Tiroidna bolest,101.3,Dr. Blazevski,,2024-06-27
+72,Marija,Stojanovska,43,Skopje,0763929964,,Depresija,85.6,Dr. Nikolova,Eurolink,2024-11-04
+73,David,Stefanovska,28,Kumanovo,0731651250,O-,,58.6,Dr. Nikolova,Makedonija osiguruvanje,2023-06-20
+74,Snezana,Stefanovska,51,Kocani,,AB+,Anemija,113.3,Dr. Petrov,Eurolink,2022-02-01
+75,Mihaela,Todorovska,78,Veles,0736163202,O-,,105.2,Dr. Petrov,Makedonija osiguruvanje,2024-06-14
+76,Mihaela,Ristovska,36,,0711783312,A+,Hipertenzija,54.6,Dr. Petrov,Triglav,2022-03-29
+77,Vesna,Blazevski,31,Veles,0702467498,B-,Anemija,,Dr. Nikolova,,2022-03-11
+78,Boris,Georgievski,51,,0756382603,A+,Artritis,103.8,Dr. Blazevski,Croatia osiguruvanje,2022-04-10
+79,Petar,Stojanovska,78,Stip,,,,61.9,Dr. Georgiev,Triglav,2022-07-06
+80,Sonja,Blazevski,81,Tetovo,,AB-,Tiroidna bolest,115.7,Dr. Blazevski,Eurolink,2022-11-22
+81,Irena,Stojanovska,63,Stip,0707240285,A-,Depresija,64.4,Dr. Ristova,Makedonija osiguruvanje,2024-05-14
+82,Luka,Dimitrovski,22,Kocani,0776424642,AB-,Srcev udar,61.9,Dr. Blazevski,Eurolink,2022-11-15
+83,Sara,Trajkovski,52,Ohrid,0759760705,AB+,Srcev udar,74.4,Dr. Nikolova,Triglav,2023-05-23
+84,Snezana,Stojanovska,67,Ohrid,0744291537,B+,,57.6,Dr. Blazevski,Croatia osiguruvanje,2024-06-09
+85,Viktorija,Blazevski,82,Ohrid,0797789963,AB+,Holesterol,50.4,Dr. Petrov,Triglav,2023-06-11
+86,Snezana,Ivanovska,47,Strumica,0742641932,B+,Dijabetes tip 2,112.6,Dr. Ristova,Winner,2023-10-04
+87,Aleksandar,Hristovska,84,Veles,0711639975,B+,Artritis,67.6,Dr. Petrov,Winner,2024-09-30
+88,Luka,Velkovska,78,Ohrid,0774524715,A+,Artritis,119.3,Dr. Georgiev,Croatia osiguruvanje,2024-04-20
+89,Metodi,Kostovski,69,Veles,0755448604,A+,Hipertenzija,57.6,Dr. Petrov,Winner,2024-05-11
+90,Luka,Andonovski,34,Tetovo,0726924567,A-,Anemija,96.6,Dr. Ristova,Eurolink,2023-04-08
+91,Trajan,Panovska,47,Stip,0771045215,AB+,Depresija,106.4,Dr. Blazevski,Winner,2023-01-16
+92,Nikola,Atanasovska,37,Stip,,AB+,Depresija,108.2,Dr. Petrov,,2023-10-27
+93,Ana,Naumovski,47,Tetovo,0769967786,B+,Holesterol,61.8,Dr. Blazevski,Triglav,2023-03-04
+94,Simon,Mitrevska,81,Ohrid,,B-,Tiroidna bolest,,Dr. Petrov,Winner,2022-08-28
+95,Sonja,Todorovska,39,,0748814187,A+,Astma,76.2,Dr. Blazevski,,2024-10-16
+96,Mihaela,Jovanovska,30,Stip,0763129055,O-,Holesterol,73.7,Dr. Nikolova,Makedonija osiguruvanje,2023-03-13
+97,Viktorija,Georgievski,50,Veles,0766598923,A+,Migrena,85.3,Dr. Blazevski,Croatia osiguruvanje,2024-10-08
+98,Boris,Blazevski,34,,,,Hipertenzija,77.9,Dr. Ristova,Eurolink,2024-04-11
+99,Petar,Velkovska,66,Strumica,,B+,Srcev udar,57.1,Dr. Petrov,Triglav,2022-03-22
+100,Simon,Dimitrovski,51,Prilep,0708225528,AB+,Astma,89.6,Dr. Ristova,Makedonija osiguruvanje,2023-10-15
+101,Viktorija,Naumovski,75,,0777919210,,Hipertenzija,88.4,Dr. Ristova,Eurolink,2022-11-15
+102,Snezana,Stojanovska,45,Bitola,0795064622,A-,Astma,81.6,Dr. Ristova,Makedonija osiguruvanje,2023-07-19
+103,Trajan,Nikolovski,81,Prilep,0701247121,O-,Migrena,111.8,Dr. Petrov,Makedonija osiguruvanje,2022-01-24
+104,Simon,Panovska,25,Strumica,0723431128,,Artritis,117.6,Dr. Georgiev,Winner,2024-08-20
+105,Luka,Kostovski,60,Strumica,0791260056,AB+,Migrena,108.2,Dr. Petrov,Eurolink,2023-11-12
+106,Mihaela,Todorovska,54,Kumanovo,0721709618,,Artritis,70.2,Dr. Blazevski,Croatia osiguruvanje,2024-05-15
+107,Irena,Atanasovska,62,,0734926409,,Tiroidna bolest,71.7,Dr. Georgiev,Winner,2024-02-21
+108,David,Micevski,29,Kocani,,AB-,Dijabetes tip 2,,Dr. Nikolova,Winner,2024-12-03
+109,Goran,Naumovski,69,,,B+,Anemija,94.3,Dr. Petrov,Winner,2024-02-06
+110,Marija,Andonovski,80,Strumica,,,,,Dr. Blazevski,Winner,2022-07-18
+111,Vesna,Blazevski,80,Kumanovo,0746347076,A-,Srcev udar,89.5,Dr. Ristova,Makedonija osiguruvanje,2022-07-04
+112,Sara,Ivanovska,40,Ohrid,0705326898,A+,Migrena,,Dr. Blazevski,Makedonija osiguruvanje,2022-02-26
+113,Ivan,Atanasovska,74,Prilep,0763082783,A-,Holesterol,76.2,Dr. Blazevski,Croatia osiguruvanje,2023-06-11
+114,Nina,Andonovski,38,Skopje,,B-,Dijabetes tip 2,114.8,Dr. Georgiev,,2022-10-14
+115,Ana,Jakimovski,36,Stip,0783427846,,Anemija,,Dr. Petrov,Triglav,2024-07-13
+116,Biljana,Ristovska,80,Prilep,0729614389,A-,Artritis,54.0,Dr. Ristova,Winner,2022-08-22
+117,Ivan,Angelovska,51,Veles,0763721158,B-,Anemija,,Dr. Petrov,Winner,2023-08-16
+118,Stefan,Micevski,85,Skopje,0764661877,AB+,Astma,69.4,Dr. Blazevski,Winner,2022-03-25
+119,Simon,Nikolovski,81,Strumica,0796168126,,,64.2,Dr. Nikolova,Triglav,2023-01-29
+120,Boris,Mitrevska,29,Kumanovo,,A+,Depresija,89.4,Dr. Ristova,Triglav,2023-06-30
+121,Nina,Micevski,27,Kocani,0792026899,,Artritis,,Dr. Nikolova,Croatia osiguruvanje,2024-02-21
+122,Sara,Nikolovski,41,Ohrid,0702618521,B+,Dijabetes tip 2,114.8,Dr. Blazevski,Croatia osiguruvanje,2022-03-03
+123,Luka,Stojanovska,30,Stip,,,Hipertenzija,103.3,Dr. Blazevski,Makedonija osiguruvanje,2024-08-10
+124,Snezana,Naumovski,68,Kumanovo,0707637628,,Hipertenzija,117.9,Dr. Ristova,Winner,2024-12-12
+125,Goran,Georgievski,24,Veles,,AB-,,75.5,Dr. Nikolova,Croatia osiguruvanje,2023-05-26
+126,David,Micevski,23,Skopje,0781600266,A+,Srcev udar,93.5,Dr. Blazevski,Eurolink,2023-07-14
+127,Riste,Ristovska,25,,0728381591,,Dijabetes tip 2,58.7,Dr. Ristova,Eurolink,2024-12-29
+128,Irena,Mitrevska,46,Kumanovo,0786095261,O+,Anemija,92.9,Dr. Georgiev,Croatia osiguruvanje,2024-08-01
+129,Goran,Ilievski,63,Skopje,0775528638,B+,,69.9,Dr. Blazevski,Eurolink,2023-10-29
+130,Luka,Atanasovska,84,Skopje,,O+,Holesterol,79.2,Dr. Blazevski,Makedonija osiguruvanje,2024-12-02
+131,Ana,Ivanovska,52,Kumanovo,0782970446,B+,Depresija,84.9,Dr. Petrov,Makedonija osiguruvanje,2024-04-20
+132,David,Micevski,54,Kumanovo,0787450854,,Migrena,95.4,Dr. Blazevski,Winner,2024-12-13
+133,Biljana,Dimitrovski,66,Veles,0754427745,B-,Dijabetes tip 2,118.0,Dr. Blazevski,,2023-05-12
+134,Irena,Mitrevska,73,Kocani,,,Depresija,81.7,Dr. Ristova,Croatia osiguruvanje,2022-03-25
+135,Nina,Naumovski,42,Tetovo,0782547577,O+,Holesterol,62.0,Dr. Ristova,Winner,2023-12-05
+136,Vasko,Georgievski,71,Kocani,0784155931,,Tiroidna bolest,78.9,Dr. Blazevski,,2023-03-02
+137,Vasko,Stefanovska,18,Skopje,0711259058,AB+,Tiroidna bolest,96.8,Dr. Petrov,Croatia osiguruvanje,2024-03-25
+138,Stefan,Naumovski,70,,0711487112,,Astma,57.0,Dr. Nikolova,Eurolink,2024-11-09
+139,Aleksandar,Atanasovska,59,,0705472974,B+,Anemija,94.0,Dr. Blazevski,,2022-12-13
+140,Sara,Ilievski,23,Strumica,,O-,Hipertenzija,61.2,Dr. Georgiev,,2023-05-26
+141,Metodi,Panovska,49,Bitola,,O+,,51.6,Dr. Nikolova,Winner,2023-09-26
+142,David,Velkovska,32,Stip,0713068449,AB-,Tiroidna bolest,79.6,Dr. Ristova,Croatia osiguruvanje,2024-04-05
+143,Metodi,Atanasovska,61,Skopje,0743144034,B+,Anemija,88.8,Dr. Nikolova,Makedonija osiguruvanje,2023-02-07
+144,Riste,Naumovski,56,Ohrid,0725374823,O-,Tiroidna bolest,91.7,Dr. Nikolova,Triglav,2024-07-16
+145,Trajan,Stojanovska,29,Kocani,,,Depresija,77.3,Dr. Petrov,Eurolink,2022-10-25
+146,Irena,Angelovska,56,Kocani,0743116153,B-,Dijabetes tip 2,107.2,Dr. Blazevski,Makedonija osiguruvanje,2023-04-09
+147,Vesna,Dimitrovski,40,Prilep,0775167812,A+,Artritis,120.0,Dr. Blazevski,,2022-02-21
+148,Sara,Blazevski,69,Skopje,0743620419,,Srcev udar,76.7,Dr. Nikolova,Winner,2023-02-10
+149,Vasko,Trajkovski,73,Prilep,,AB-,Hipertenzija,118.2,Dr. Petrov,Croatia osiguruvanje,2022-03-29
+150,Viktorija,Blazevski,46,Veles,0776709278,AB+,,98.4,Dr. Petrov,Croatia osiguruvanje,2024-05-18

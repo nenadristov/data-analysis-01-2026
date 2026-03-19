@@ -1,0 +1,101 @@
+OrderID,ClientID,ClientName,Email,Phone,Address,City,Country,OrderDate,Item,Quantity,Price,Total
+9f6c37d3-9f6a-4852-b88d-8bf875bfd8d4,ef93656f-96eb-4d0c-8719-46b2fa1d8a1d,Robert Young,marylarsen@example.com,001-972-712-1462x328,"9863 Parrish Burg
+Garzachester, OR 34311",East Dawnfurt,Haiti,2024-04-08,analysis,2,31.14,62.28
+799ac334-8b05-4ab5-8f48-268c3e541212,737ae74c-cb8d-4d40-93f0-4b2b9ea5287c,Anne Hudson,lopezmegan@example.com,(841)220-8360x343,"7519 Reyes Springs
+Wilsonton, AK 39117",New Elizabeth,Albania,2024-11-01,tell,1,72.9,72.9
+235b43af-1529-4007-ae59-0c500e6330fa,77f98de3-272d-4bf6-9806-0a8fb4628ec5,Shannon Ayala,blakejessica@example.net,905-633-6646x53039,"2234 Randy Hills Apt. 658
+Carpenterbury, IN 20262",Bauerfort,Djibouti,2024-02-22,nor,7,378.05,2646.35
+df359be3-e970-4e6b-86ba-71f133025009,9b1cba96-b15a-4660-bcda-b9d6e5cfd344,Taylor Mcknight,tracyrobinson@example.com,+1-417-844-2460x65490,"85709 Alison Roads Suite 520
+Saraside, ID 81889",North Benjaminton,Ecuador,2024-04-09,medical,8,417.1,3336.8
+f315f406-831b-487c-946c-a457ae7c7922,bad329c6-1402-4ba9-bb8f-f451ecd4c2c3,Dylan Foley MD,raymondmeyer@example.net,+1-886-300-7864x97616,"4288 Fuentes Mission Apt. 331
+Lake Jeffery, ND 67447",Edwardport,Israel,2024-07-26,his,2,101.46,202.92
+49f78d6a-278f-4c31-b0fc-1ca33e03196f,d624168c-1f5a-443a-894d-1eb41139d14e,Wanda Griffin,carol11@example.org,856.740.6404,"6160 Brian Mews Apt. 516
+East Michael, ID 54923",Robinsonstad,Morocco,2024-03-17,base,9,393.62,3542.58
+5f728aba-5bcc-466b-a892-14acc3ef5e8e,c48c929c-c680-4c3c-9c50-eef4dbd42fb5,Dr. Linda Hayes,hogannatalie@example.org,595.844.7820,"633 Marie Brooks
+New Veronica, KY 93761",Craigtown,Madagascar,2024-11-08,indicate,10,312.39,3123.8999999999996
+e3ebe32f-ce18-44e9-b4fd-0617a56b2eeb,89d80760-2a8b-4a39-8aba-61b3c1fa8186,David Black,diane98@example.net,2906097089,"1504 Odom Tunnel
+East Kyle, OK 46530",West Ericbury,Seychelles,2024-05-22,population,2,418.74,837.48
+7960ee3f-3869-4603-9aa9-fde839f7f2de,0b51bdab-9f4f-4be6-9ba5-5bbc1fafce19,Corey Brown,kimberly48@example.org,(789)438-6520,"9892 Williams Roads Apt. 135
+Rogersfurt, OR 80864",Port Stacyfort,Ukraine,2024-12-10,necessary,8,173.7,1389.6
+eb827ebc-945f-4e0d-a049-b5bfeccd893c,ec24cc9f-a2f5-40f2-9fb7-ff4f03fe3a07,Tara Jones,rbarnett@example.com,397-709-9182,"975 Turner Mills
+Matthewburgh, ME 50110",Kristineberg,Saint Lucia,2024-02-13,free,1,217.59,217.59
+f315f406-831b-487c-946c-a457ae7c7922,bad329c6-1402-4ba9-bb8f-f451ecd4c2c3,Dylan Foley MD,raymondmeyer@example.net,+1-886-300-7864x97616,"4288 Fuentes Mission Apt. 331
+Lake Jeffery, ND 67447",Edwardport,Israel,2024-07-26,his,2,101.46,202.92
+ef21b5ac-30ae-4955-a82c-950d0ab109c9,382a177d-e68d-4cb7-9bc6-6c9803602ed7,Mary Brooks,jeffery93@example.com,001-411-420-0618x070,"21054 Michael Ford
+Klinefurt, OR 49578",Morrisonborough,Comoros,2024-07-06,including,8,320.93,2567.44
+34d64a8a-0a35-4010-90f1-c65256aede21,9bc1afc1-0a48-47ce-b4b1-636730d79cfe,Brandon Campbell,samuelevans@example.org,257.549.0657x711,"Unit 6552 Box 1161
+DPO AE 73479",East Amanda,Bermuda,2024-03-16,during,10,380.25,3802.5
+235b43af-1529-4007-ae59-0c500e6330fa,77f98de3-272d-4bf6-9806-0a8fb4628ec5,Shannon Ayala,blakejessica@example.net,905-633-6646x53039,"2234 Randy Hills Apt. 658
+Carpenterbury, IN 20262",Bauerfort,Djibouti,2024-02-22,nor,7,378.05,2646.35
+7960ee3f-3869-4603-9aa9-fde839f7f2de,0b51bdab-9f4f-4be6-9ba5-5bbc1fafce19,Corey Brown,kimberly48@example.org,(789)438-6520,"9892 Williams Roads Apt. 135
+Rogersfurt, OR 80864",Port Stacyfort,Ukraine,2024-12-10,necessary,8,173.7,1389.6
+fc8391d4-1cb5-4562-92a6-a39820870e31,d512738f-4b2c-4547-be20-820391df9242,Mary Moore,weaverwilliam@example.com,001-232-373-2431,"0928 Jonathan Square Apt. 147
+Cynthiatown, MH 70308",Phyllisstad,Eritrea,2024-03-21,evening,5,78.27,391.34999999999997
+cebcd3e6-4d6a-4cf3-95cb-6a02784ddac2,52ddb46f-6158-4ce8-a309-aa47129fae67,Justin Foley,faithmartinez@example.org,926.445.4488x0013,"5238 April Prairie Suite 091
+Port Michael, OH 19369",Davenportmouth,Bulgaria,2024-01-17,forget,2,57.44,114.88
+44107404-a0a4-4a78-8985-425bd0e58d9d,668c526a-a69a-40d7-8455-f46a39088274,Morgan Parker,schneidermichelle@example.net,+1-968-992-9284,"USNS Palmer
+FPO AP 40248",Alexanderstad,Aruba,2024-10-07,physical,10,420.44,4204.4
+5f728aba-5bcc-466b-a892-14acc3ef5e8e,c48c929c-c680-4c3c-9c50-eef4dbd42fb5,Dr. Linda Hayes,hogannatalie@example.org,595.844.7820,"633 Marie Brooks
+New Veronica, KY 93761",Craigtown,Madagascar,2024-11-08,indicate,10,312.39,3123.8999999999996
+34d64a8a-0a35-4010-90f1-c65256aede21,9bc1afc1-0a48-47ce-b4b1-636730d79cfe,Brandon Campbell,samuelevans@example.org,257.549.0657x711,"Unit 6552 Box 1161
+DPO AE 73479",East Amanda,Bermuda,2024-03-16,during,10,380.25,3802.5
+560cdfc9-dfee-4636-b89a-f8b78795a2f6,c09d45d0-04dd-4e5b-ac1c-09ceccdf4441,Curtis Berry,virginia72@example.net,953.601.4773x03435,"28095 Colin Parkway
+Port Miketon, MI 60387",South David,Grenada,2024-01-30,tell,2,119.99,239.98
+34d64a8a-0a35-4010-90f1-c65256aede21,9bc1afc1-0a48-47ce-b4b1-636730d79cfe,Brandon Campbell,samuelevans@example.org,257.549.0657x711,"Unit 6552 Box 1161
+DPO AE 73479",East Amanda,Bermuda,2024-03-16,during,10,380.25,3802.5
+f71fe7a3-048d-4db8-97ae-8911260f733e,04015bfe-a224-424c-9088-90f2c424eb36,Gregory Clark,olsonshelley@example.com,(550)410-8515,"51706 Robin Freeway
+South Sydneymouth, OK 66178",Port Laurie,Guernsey,2024-04-16,help,5,92.79,463.95000000000005
+a6ef8200-c5f9-4ebe-9fad-f7803d841226,b509678c-b609-49d3-8a21-98cb9b0ac533,Veronica Weaver,rjones@example.org,001-269-796-9830x670,"46369 Simpson Islands
+Smithburgh, GA 21369",East Nicole,Burundi,2024-01-21,ten,8,438.84,3510.72
+b93e9f91-a4ee-4814-8522-371fbd2ec1ef,07420240-d396-47c5-8d2e-b97fdf848b75,Bernard Gibson,samanthagriffin@example.net,(980)747-6629,"6824 Kelly Loaf
+North Jessica, WV 85040",Reidport,India,2024-10-17,however,10,263.52,2635.2
+1002206b-7806-4ebc-a354-feef2f5fcef8,11710193-6e82-48a1-82e3-347f5d66e59d,Chad Lloyd,mtucker@example.com,5485054528,"12071 Jimenez Summit
+Scottport, WA 89432",Johnsontown,Tuvalu,2024-06-28,side,3,322.37,967.11
+dc88d8bf-409b-4d89-a825-4e4344229300,2dfc0e77-5640-4db0-b398-ef381b70ad26,Eric Jackson,jhartman@example.org,714-244-5295x7503,"455 Richardson Pines
+Lake Joshuaside, VA 59048",Adrianachester,Falkland Islands (Malvinas),2024-08-12,huge,4,360.57,1442.28
+b93e9f91-a4ee-4814-8522-371fbd2ec1ef,07420240-d396-47c5-8d2e-b97fdf848b75,Bernard Gibson,samanthagriffin@example.net,(980)747-6629,"6824 Kelly Loaf
+North Jessica, WV 85040",Reidport,India,2024-10-17,however,10,263.52,2635.2
+44107404-a0a4-4a78-8985-425bd0e58d9d,668c526a-a69a-40d7-8455-f46a39088274,Morgan Parker,schneidermichelle@example.net,+1-968-992-9284,"USNS Palmer
+FPO AP 40248",Alexanderstad,Aruba,2024-10-07,physical,10,420.44,4204.4
+90d2228c-5dea-4708-aec6-2c60176f1e5c,08336f39-ab1b-4dd2-8b0e-1a6b6ef5e87d,Valerie Mcclain,coxjessica@example.org,001-315-321-9354x338,"30548 Brown Roads Suite 248
+Stevenschester, AR 60514",Seanfort,Dominican Republic,2024-09-01,energy,5,144.77,723.85
+914b5b1d-f73d-4a70-acef-b28e62799f1d,6a6b03d8-a500-4e53-aad9-1affab59eec5,Willie Green,tylercarter@example.com,499.810.8934,"33752 Collier Loop
+Shawnhaven, OK 58123",Choifurt,Lithuania,2024-11-03,claim,7,24.34,170.38
+5f728aba-5bcc-466b-a892-14acc3ef5e8e,c48c929c-c680-4c3c-9c50-eef4dbd42fb5,Dr. Linda Hayes,hogannatalie@example.org,595.844.7820,"633 Marie Brooks
+New Veronica, KY 93761",Craigtown,Madagascar,2024-11-08,indicate,10,312.39,3123.8999999999996
+5f728aba-5bcc-466b-a892-14acc3ef5e8e,c48c929c-c680-4c3c-9c50-eef4dbd42fb5,Dr. Linda Hayes,hogannatalie@example.org,595.844.7820,"633 Marie Brooks
+New Veronica, KY 93761",Craigtown,Madagascar,2024-11-08,indicate,10,312.39,3123.8999999999996
+cebcd3e6-4d6a-4cf3-95cb-6a02784ddac2,52ddb46f-6158-4ce8-a309-aa47129fae67,Justin Foley,faithmartinez@example.org,926.445.4488x0013,"5238 April Prairie Suite 091
+Port Michael, OH 19369",Davenportmouth,Bulgaria,2024-01-17,forget,2,57.44,114.88
+7960ee3f-3869-4603-9aa9-fde839f7f2de,0b51bdab-9f4f-4be6-9ba5-5bbc1fafce19,Corey Brown,kimberly48@example.org,(789)438-6520,"9892 Williams Roads Apt. 135
+Rogersfurt, OR 80864",Port Stacyfort,Ukraine,2024-12-10,necessary,8,173.7,1389.6
+f71fe7a3-048d-4db8-97ae-8911260f733e,04015bfe-a224-424c-9088-90f2c424eb36,Gregory Clark,olsonshelley@example.com,(550)410-8515,"51706 Robin Freeway
+South Sydneymouth, OK 66178",Port Laurie,Guernsey,2024-04-16,help,5,92.79,463.95000000000005
+f8268cff-6e40-468c-8ecf-52e1aa0fea1e,3f1d54d2-aba1-486d-a502-e7f428ac110d,Kelly Paul,aallison@example.com,915-262-7112x663,"9077 Whitney Keys Suite 771
+North Craigland, AR 03467",Port Adamville,Guinea-Bissau,2024-08-15,rest,4,455.55,1822.2
+dd735bf6-db9d-4597-b94d-4fa3fd872b4b,5e8bbeb9-17b7-46c6-8eb9-76ac20e3d8e1,Susan Poole,taylorpaul@example.org,001-665-389-9257x3696,"66943 Daniels Island
+West Kimberly, HI 79248",South Lindatown,Vietnam,2024-05-14,though,5,93.05,465.25
+f71fe7a3-048d-4db8-97ae-8911260f733e,04015bfe-a224-424c-9088-90f2c424eb36,Gregory Clark,olsonshelley@example.com,(550)410-8515,"51706 Robin Freeway
+South Sydneymouth, OK 66178",Port Laurie,Guernsey,2024-04-16,help,5,92.79,463.95000000000005
+df359be3-e970-4e6b-86ba-71f133025009,9b1cba96-b15a-4660-bcda-b9d6e5cfd344,Taylor Mcknight,tracyrobinson@example.com,+1-417-844-2460x65490,"85709 Alison Roads Suite 520
+Saraside, ID 81889",North Benjaminton,Ecuador,2024-04-09,medical,8,417.1,3336.8
+9194509d-94d2-4c63-ae6a-338b9c9db5cd,e0cb0d2c-8f52-4b36-ba52-2a9ba9e5e48f,Katherine Richardson,morrismaria@example.com,001-221-242-6937x93752,"70275 Stephen Corner
+Myersville, FL 48521",New Morganland,Haiti,2024-01-22,TV,3,263.73,791.19
+d1fec864-9228-461d-a542-bf8136cf5715,941808b3-f8ec-4793-8786-5499cd56e2b0,Brittany Jones,brycelopez@example.com,+1-767-242-7868x986,"3387 Lewis Trail
+New Markville, MH 80931",Edwardsfurt,Saint Martin,2024-11-26,ball,2,366.11,732.22
+fd8ece4d-ca2e-487b-b722-cd2527ecfb1b,055f2e61-76d0-47d0-888f-71b272f5caf6,Cheryl Walsh,shellystewart@example.org,700.554.2141,"062 Diaz Lights
+East Jesus, PW 18659",Port Diane,Faroe Islands,2024-03-31,effort,7,203.99,1427.93
+25f02034-45fc-4f2a-ad58-00afc87051b5,3cd3d515-a51e-4b88-adc4-0a4c73e1404a,Kelsey Shelton,uhenderson@example.net,+1-521-962-3376x97757,"636 Stacy Isle
+West Brandonhaven, IA 32978",West Courtneyfurt,Liechtenstein,2024-07-02,project,6,453.62,2721.7200000000003
+ef21b5ac-30ae-4955-a82c-950d0ab109c9,382a177d-e68d-4cb7-9bc6-6c9803602ed7,Mary Brooks,jeffery93@example.com,001-411-420-0618x070,"21054 Michael Ford
+Klinefurt, OR 49578",Morrisonborough,Comoros,2024-07-06,including,8,320.93,2567.44
+fc8391d4-1cb5-4562-92a6-a39820870e31,d512738f-4b2c-4547-be20-820391df9242,Mary Moore,weaverwilliam@example.com,001-232-373-2431,"0928 Jonathan Square Apt. 147
+Cynthiatown, MH 70308",Phyllisstad,Eritrea,2024-03-21,evening,5,78.27,391.34999999999997
+49f78d6a-278f-4c31-b0fc-1ca33e03196f,d624168c-1f5a-443a-894d-1eb41139d14e,Wanda Griffin,carol11@example.org,856.740.6404,"6160 Brian Mews Apt. 516
+East Michael, ID 54923",Robinsonstad,Morocco,2024-03-17,base,9,393.62,3542.58
+dd0afe6c-db00-4103-9de1-454238435f2e,a2bfe292-1c87-490a-82de-2fb0da6db586,Brian Acosta,bowersjames@example.com,280.293.0402x913,"065 Martinez Throughway Apt. 948
+Frankfurt, WI 07924",Lake Kristinehaven,Sri Lanka,2024-01-08,have,5,430.67,2153.35
+1002206b-7806-4ebc-a354-feef2f5fcef8,11710193-6e82-48a1-82e3-347f5d66e59d,Chad Lloyd,mtucker@example.com,5485054528,"12071 Jimenez Summit
+Scottport, WA 89432",Johnsontown,Tuvalu,2024-06-28,side,3,322.37,967.11
+fd8ece4d-ca2e-487b-b722-cd2527ecfb1b,055f2e61-76d0-47d0-888f-71b272f5caf6,Cheryl Walsh,shellystewart@example.org,700.554.2141,"062 Diaz Lights
+East Jesus, PW 18659",Port Diane,Faroe Islands,2024-03-31,effort,7,203.99,1427.93

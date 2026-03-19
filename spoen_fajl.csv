@@ -1,0 +1,101 @@
+Customer_ID,Name,Email,Phone,Address,Registration_Date,Order_ID,Order_Date,Product,Quantity,Total_Amount
+1,Benjamin Rogers,mbell@example.net,001-780-244-1689x546,"3021 Bennett Island Suite 863, Lake Michaelchester, TN 40556",2021-06-13,39,2024-01-30,Mouse,5,6267.38
+2,Brandi Warner,christymcintosh@example.org,+1-775-916-9159x4278,"Unit 6195 Box 9791, DPO AP 99487",2023-09-15,87,2024-10-03,Tablet,5,192.75
+4,Jennifer Ward,georgegeorge@example.com,843.881.0128,"53016 Frank Dam, Rivasport, GU 83823",2024-10-01,4,2024-10-05,Monitor,1,4389.9
+4,Jennifer Ward,georgegeorge@example.com,843.881.0128,"53016 Frank Dam, Rivasport, GU 83823",2024-10-01,17,2024-07-14,Mouse,4,2742.5
+4,Jennifer Ward,georgegeorge@example.com,843.881.0128,"53016 Frank Dam, Rivasport, GU 83823",2024-10-01,32,2024-10-28,Mouse,2,4913.27
+4,Jennifer Ward,georgegeorge@example.com,843.881.0128,"53016 Frank Dam, Rivasport, GU 83823",2024-10-01,77,2024-03-23,Laptop,1,8222.59
+5,Ryan Wright,michael42@example.org,698.275.9933x555,"697 Hahn Mountains, West Alicia, TN 09590",2022-05-24,61,2024-08-24,Smartphone,3,8350.74
+6,Benjamin Allen,vanessa56@example.org,999.883.1084,"56674 Scott Viaduct Suite 035, Whitebury, PA 47243",2023-06-22,2,2024-09-25,Smartphone,3,9347.4
+7,Carrie Long,lisa64@example.org,(478)799-0640,"Unit 6900 Box 9775, DPO AP 24350",2023-12-26,19,2024-03-28,Mouse,3,4398.44
+7,Carrie Long,lisa64@example.org,(478)799-0640,"Unit 6900 Box 9775, DPO AP 24350",2023-12-26,64,2024-11-06,Mouse,2,8940.7
+7,Carrie Long,lisa64@example.org,(478)799-0640,"Unit 6900 Box 9775, DPO AP 24350",2023-12-26,89,2024-07-23,Keyboard,5,97.7
+8,Samuel Alvarez,johnsmith@example.net,219-728-2229x35287,"31821 Brian Plaza Apt. 982, West Trevor, CO 55582",2021-03-10,11,2024-10-27,Laptop,5,9960.56
+8,Samuel Alvarez,johnsmith@example.net,219-728-2229x35287,"31821 Brian Plaza Apt. 982, West Trevor, CO 55582",2021-03-10,43,2024-05-06,Tablet,2,4316.65
+8,Samuel Alvarez,johnsmith@example.net,219-728-2229x35287,"31821 Brian Plaza Apt. 982, West Trevor, CO 55582",2021-03-10,59,2024-03-21,Smartphone,5,4286.35
+9,Rachel Gilmore,qcruz@example.net,(652)650-7862,"265 Johnson Ville, Andersonshire, GU 25348",2024-11-17,1,2024-05-19,Keyboard,5,4203.42
+10,Luis Austin,charlesevans@example.com,+1-315-439-1799x58906,"688 Campbell Course, Thompsontown, SC 63699",2022-07-20,20,2024-08-17,Keyboard,3,7060.72
+10,Luis Austin,charlesevans@example.com,+1-315-439-1799x58906,"688 Campbell Course, Thompsontown, SC 63699",2022-07-20,24,2024-05-15,Monitor,2,9766.5
+11,Michael Dawson,timothybrown@example.net,+1-413-522-0868x62080,"72573 Stephenson Greens Suite 691, Gonzalezstad, NJ 48483",2021-03-30,27,2024-11-12,Laptop,2,8284.56
+12,Margaret Travis,sarahsanchez@example.net,+1-538-842-7700,"2996 Tina Lakes, Justinchester, AL 93999",2024-01-04,58,2024-05-21,Monitor,2,8679.29
+13,Wendy Solomon,clarkmaurice@example.org,+1-280-675-5073x0039,"446 Weiss Spring, Lake Johnport, TX 32929",2024-01-16,45,2024-04-18,Keyboard,5,254.62
+14,Donald Nelson,philip33@example.net,001-821-604-8582x9574,"8177 Karen Grove, Port Christinatown, TN 00603",2020-09-22,35,2024-08-22,Mouse,1,4783.13
+14,Donald Nelson,philip33@example.net,001-821-604-8582x9574,"8177 Karen Grove, Port Christinatown, TN 00603",2020-09-22,93,2024-01-12,Laptop,5,4182.99
+15,Michael Young,fjames@example.net,919-321-9897x4455,"2427 Marilyn Village, Lake Kenneth, FL 90453",2020-09-11,28,2024-03-15,Laptop,4,8379.29
+15,Michael Young,fjames@example.net,919-321-9897x4455,"2427 Marilyn Village, Lake Kenneth, FL 90453",2020-09-11,30,2024-12-12,Mouse,2,2967.5
+16,Erica Edwards,sryan@example.org,(477)371-0180x9990,"Unit 5580 Box 6599, DPO AP 42427",2023-08-22,5,2024-06-23,Mouse,5,5366.67
+16,Erica Edwards,sryan@example.org,(477)371-0180x9990,"Unit 5580 Box 6599, DPO AP 42427",2023-08-22,47,2024-09-21,Laptop,1,9128.75
+16,Erica Edwards,sryan@example.org,(477)371-0180x9990,"Unit 5580 Box 6599, DPO AP 42427",2023-08-22,68,2024-06-07,Smartphone,3,4876.6
+16,Erica Edwards,sryan@example.org,(477)371-0180x9990,"Unit 5580 Box 6599, DPO AP 42427",2023-08-22,72,2024-03-19,Laptop,3,2675.6
+16,Erica Edwards,sryan@example.org,(477)371-0180x9990,"Unit 5580 Box 6599, DPO AP 42427",2023-08-22,80,2024-06-13,Smartphone,2,6337.91
+17,Audrey Fuller,tinamorgan@example.org,+1-925-575-2583x4855,"6275 Brent Plaza, Lawrenceview, NY 82646",2024-07-05,42,2024-03-01,Mouse,3,545.0
+17,Audrey Fuller,tinamorgan@example.org,+1-925-575-2583x4855,"6275 Brent Plaza, Lawrenceview, NY 82646",2024-07-05,71,2024-09-08,Keyboard,5,828.84
+17,Audrey Fuller,tinamorgan@example.org,+1-925-575-2583x4855,"6275 Brent Plaza, Lawrenceview, NY 82646",2024-07-05,85,2024-09-14,Monitor,2,9852.24
+17,Audrey Fuller,tinamorgan@example.org,+1-925-575-2583x4855,"6275 Brent Plaza, Lawrenceview, NY 82646",2024-07-05,88,2024-09-03,Smartphone,2,4692.35
+18,Louis Eaton,jonespamela@example.net,001-577-692-1560,"0891 Lauren Station, Laurenport, NM 65027",2022-04-05,63,2024-08-22,Keyboard,2,6094.84
+18,Louis Eaton,jonespamela@example.net,001-577-692-1560,"0891 Lauren Station, Laurenport, NM 65027",2022-04-05,67,2024-02-28,Tablet,1,1361.8
+18,Louis Eaton,jonespamela@example.net,001-577-692-1560,"0891 Lauren Station, Laurenport, NM 65027",2022-04-05,74,2024-01-19,Monitor,4,1774.14
+19,Edward Pratt,kevincruz@example.com,423-672-3103x558,"04777 Jennifer Park, Matthewburgh, SD 35823",2020-05-21,51,2024-11-07,Tablet,2,595.48
+19,Edward Pratt,kevincruz@example.com,423-672-3103x558,"04777 Jennifer Park, Matthewburgh, SD 35823",2020-05-21,91,2024-10-14,Laptop,1,263.52
+19,Edward Pratt,kevincruz@example.com,423-672-3103x558,"04777 Jennifer Park, Matthewburgh, SD 35823",2020-05-21,95,2024-07-03,Mouse,1,4417.85
+19,Edward Pratt,kevincruz@example.com,423-672-3103x558,"04777 Jennifer Park, Matthewburgh, SD 35823",2020-05-21,98,2024-08-31,Tablet,1,536.12
+20,Brianna House,amanda55@example.com,817.764.8544,"479 Kimberly Stravenue Apt. 841, North Joseph, OK 49461",2023-01-15,57,2024-08-25,Smartphone,3,5306.32
+20,Brianna House,amanda55@example.com,817.764.8544,"479 Kimberly Stravenue Apt. 841, North Joseph, OK 49461",2023-01-15,83,2024-01-18,Tablet,3,9568.78
+21,Jose Saunders,christopher53@example.org,3183817247,"7874 Aguirre Lodge Suite 552, Melissaton, FL 55861",2022-12-04,60,2024-02-29,Mouse,1,8360.45
+22,Adrian West,erinlittle@example.net,3252337247,"USNV Snyder, FPO AP 04837",2022-01-10,55,2024-02-21,Smartphone,2,7354.82
+23,Amber Rodriguez,adrianaross@example.net,953-282-9289x9510,"75654 Heather Land, West Michaelfurt, MH 75327",2023-12-02,76,2024-02-19,Monitor,1,4603.8
+23,Amber Rodriguez,adrianaross@example.net,953-282-9289x9510,"75654 Heather Land, West Michaelfurt, MH 75327",2023-12-02,81,2024-08-16,Smartphone,1,5669.2
+23,Amber Rodriguez,adrianaross@example.net,953-282-9289x9510,"75654 Heather Land, West Michaelfurt, MH 75327",2023-12-02,99,2024-01-11,Smartphone,4,7493.87
+24,William Wiley,cindynguyen@example.com,(895)913-2861,"29218 Maldonado Village Suite 606, Millerland, MP 25072",2021-04-05,50,2024-03-06,Smartphone,4,5114.54
+25,Michael Dixon,smooney@example.com,+1-333-625-1463,"70172 Cook Streets Apt. 558, South James, CO 20097",2024-12-11,3,2024-01-22,Laptop,3,1161.79
+25,Michael Dixon,smooney@example.com,+1-333-625-1463,"70172 Cook Streets Apt. 558, South James, CO 20097",2024-12-11,54,2024-04-25,Keyboard,5,7063.41
+25,Michael Dixon,smooney@example.com,+1-333-625-1463,"70172 Cook Streets Apt. 558, South James, CO 20097",2024-12-11,73,2024-06-26,Monitor,1,3377.1
+25,Michael Dixon,smooney@example.com,+1-333-625-1463,"70172 Cook Streets Apt. 558, South James, CO 20097",2024-12-11,96,2024-10-02,Monitor,2,9360.7
+26,James Hernandez,cbarker@example.com,818.618.1215x1434,"40013 Sharon Station Suite 438, Lake Michelefurt, ID 11075",2024-12-09,9,2024-10-25,Laptop,1,163.33
+26,James Hernandez,cbarker@example.com,818.618.1215x1434,"40013 Sharon Station Suite 438, Lake Michelefurt, ID 11075",2024-12-09,62,2024-07-29,Tablet,2,1442.2
+26,James Hernandez,cbarker@example.com,818.618.1215x1434,"40013 Sharon Station Suite 438, Lake Michelefurt, ID 11075",2024-12-09,92,2024-02-06,Keyboard,3,873.86
+27,Stacey Ward,gvance@example.net,281.674.1156,"589 Mark Knolls, Leahshire, SD 87551",2023-01-15,8,2024-02-23,Mouse,2,6202.53
+27,Stacey Ward,gvance@example.net,281.674.1156,"589 Mark Knolls, Leahshire, SD 87551",2023-01-15,40,2024-09-02,Keyboard,5,9433.82
+28,Eric Young,tammy78@example.org,001-964-461-1119x14064,"7268 Garcia Estates Suite 357, Nicoleshire, AL 56858",2020-12-03,31,2024-07-05,Smartphone,5,1520.97
+30,Carly Stewart,blara@example.com,745.652.6205,"042 Michelle Harbor Suite 113, New Dawnton, CO 84768",2023-12-01,97,2024-04-15,Mouse,1,7703.43
+32,Jose Haney,pholmes@example.org,+1-954-296-5158,"6308 Bernard Common Suite 894, Diazside, NH 66583",2020-05-28,46,2024-09-28,Smartphone,5,4467.42
+33,Michelle Hamilton,wrogers@example.com,001-391-333-6903x31675,"419 Roth Rue Suite 636, South John, NH 36372",2020-08-10,41,2024-09-14,Tablet,1,6575.83
+33,Michelle Hamilton,wrogers@example.com,001-391-333-6903x31675,"419 Roth Rue Suite 636, South John, NH 36372",2020-08-10,52,2024-10-10,Monitor,4,8479.8
+33,Michelle Hamilton,wrogers@example.com,001-391-333-6903x31675,"419 Roth Rue Suite 636, South John, NH 36372",2020-08-10,75,2024-06-22,Monitor,1,1453.93
+34,Laura Garcia,zreed@example.net,001-896-567-3135x36472,"62089 Garcia Park Suite 439, Rochaburgh, AZ 16888",2020-08-29,49,2024-12-07,Laptop,1,5421.85
+35,Donna Cole,karen30@example.org,426.227.5882,"9477 Haas Loop Apt. 309, Lisashire, NC 24522",2023-11-25,53,2024-05-07,Monitor,5,405.7
+36,Sarah Steele,jenkinsvictoria@example.org,355.623.0711,"735 Lisa Heights, Lake David, RI 93230",2020-06-19,10,2024-12-08,Laptop,2,8993.94
+37,Craig Roberts,lawrenceashley@example.net,701-499-2200x40717,"5041 Michael Union, Riceshire, FM 97069",2022-02-01,70,2024-12-06,Laptop,5,2890.84
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,12,2024-05-07,Monitor,3,1110.43
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,16,2024-03-09,Keyboard,4,4254.25
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,23,2024-06-24,Keyboard,5,6043.31
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,26,2024-07-29,Smartphone,3,5047.93
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,36,2024-08-12,Smartphone,4,9108.1
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,84,2024-05-17,Mouse,5,6083.24
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,90,2024-06-07,Tablet,1,78.63
+38,William Salazar,reyessylvia@example.net,001-730-841-4558,"5453 Chad Flats Suite 348, West Jennifer, RI 71047",2022-10-07,100,2024-06-20,Smartphone,4,3090.85
+39,Paul Lang,george00@example.com,(527)543-1825,"72773 Woods Views Apt. 909, East John, PR 18085",2024-02-28,18,2024-11-05,Smartphone,3,9067.45
+39,Paul Lang,george00@example.com,(527)543-1825,"72773 Woods Views Apt. 909, East John, PR 18085",2024-02-28,25,2024-09-04,Monitor,4,5386.63
+39,Paul Lang,george00@example.com,(527)543-1825,"72773 Woods Views Apt. 909, East John, PR 18085",2024-02-28,37,2024-05-08,Mouse,3,9839.47
+39,Paul Lang,george00@example.com,(527)543-1825,"72773 Woods Views Apt. 909, East John, PR 18085",2024-02-28,79,2024-11-08,Smartphone,3,1646.81
+40,Jeffrey Herrera,ufuller@example.net,867-601-7894x17955,"61229 Courtney Rest Suite 504, Theresaport, FM 58272",2024-11-18,34,2024-01-23,Keyboard,3,4509.45
+41,Austin Stewart,barnesbarbara@example.org,387.813.5262x337,"940 Ross Points Apt. 282, Nunezland, AK 20166",2020-05-03,7,2024-08-09,Mouse,1,877.95
+41,Austin Stewart,barnesbarbara@example.org,387.813.5262x337,"940 Ross Points Apt. 282, Nunezland, AK 20166",2020-05-03,44,2024-04-26,Monitor,3,5802.25
+41,Austin Stewart,barnesbarbara@example.org,387.813.5262x337,"940 Ross Points Apt. 282, Nunezland, AK 20166",2020-05-03,86,2024-10-03,Keyboard,1,6060.37
+43,Alex Contreras,qmorse@example.com,(375)426-6269x1413,"725 Scott Creek, Kellyburgh, AR 18475",2020-02-16,38,2024-06-08,Keyboard,5,4674.21
+44,Jacqueline Wade,kristin48@example.org,+1-270-420-9774x00962,"7595 Beth Union, Nunezbury, MH 64089",2020-10-27,15,2024-09-07,Laptop,3,925.87
+44,Jacqueline Wade,kristin48@example.org,+1-270-420-9774x00962,"7595 Beth Union, Nunezbury, MH 64089",2020-10-27,22,2024-08-31,Keyboard,4,1517.38
+44,Jacqueline Wade,kristin48@example.org,+1-270-420-9774x00962,"7595 Beth Union, Nunezbury, MH 64089",2020-10-27,33,2024-04-15,Keyboard,3,1099.7
+44,Jacqueline Wade,kristin48@example.org,+1-270-420-9774x00962,"7595 Beth Union, Nunezbury, MH 64089",2020-10-27,48,2024-07-10,Mouse,3,4533.99
+45,Breanna Roth,michellewells@example.com,001-570-991-6861,"8824 Rodriguez Radial, Lake Elizabethside, MN 17858",2023-07-01,14,2024-08-14,Tablet,3,1655.25
+46,Daniel Wilson,epowers@example.net,001-952-464-3666,"5340 Pearson Points, Forbesberg, MT 49925",2023-08-27,13,2024-09-09,Laptop,1,5978.86
+47,Becky Knapp,brittanylopez@example.net,+1-715-923-9822x40222,"911 Mccoy Corner Apt. 100, Kevinberg, DE 66887",2021-03-09,6,2024-08-31,Smartphone,3,6007.39
+47,Becky Knapp,brittanylopez@example.net,+1-715-923-9822x40222,"911 Mccoy Corner Apt. 100, Kevinberg, DE 66887",2021-03-09,56,2024-08-20,Mouse,3,9667.77
+47,Becky Knapp,brittanylopez@example.net,+1-715-923-9822x40222,"911 Mccoy Corner Apt. 100, Kevinberg, DE 66887",2021-03-09,66,2024-01-08,Monitor,2,7782.53
+48,Colleen Campbell,ryan00@example.org,(866)527-2806x0296,"6553 Jenkins Center, Alexisfurt, VI 24769",2022-09-21,29,2024-02-05,Laptop,3,7854.46
+48,Colleen Campbell,ryan00@example.org,(866)527-2806x0296,"6553 Jenkins Center, Alexisfurt, VI 24769",2022-09-21,65,2024-03-18,Monitor,2,6885.68
+48,Colleen Campbell,ryan00@example.org,(866)527-2806x0296,"6553 Jenkins Center, Alexisfurt, VI 24769",2022-09-21,69,2024-01-22,Tablet,1,274.47
+48,Colleen Campbell,ryan00@example.org,(866)527-2806x0296,"6553 Jenkins Center, Alexisfurt, VI 24769",2022-09-21,82,2024-05-01,Smartphone,2,6105.61
+49,Scott David,andersonwanda@example.net,876.774.8575x79849,"74870 Brandon Island, West Barbara, MH 22828",2022-01-21,78,2024-07-24,Monitor,4,1305.58
+49,Scott David,andersonwanda@example.net,876.774.8575x79849,"74870 Brandon Island, West Barbara, MH 22828",2022-01-21,94,2024-07-11,Monitor,2,3201.0
+50,Shawn Nichols,cruzsarah@example.org,842-319-6831x53353,"3127 Johnson Courts Apt. 451, Lake Justinshire, MP 40657",2024-01-05,21,2024-09-10,Keyboard,4,4742.69
