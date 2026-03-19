@@ -20,8 +20,10 @@ def update_dostava_za_3_dena(red):
     """
     if pd.isna(red["datum_isporaka"]):
         nov_datum = red["datum_naracka"] + timedelta(days=3)
-        # Formatiraj go noviot datum vo format "YYYY-MM-DD"
         nov_datum = nov_datum.strftime("%Y-%m-%d")
         return nov_datum
     else:
         return red["datum_isporaka"]
+    
+def pecati_zdravo():
+    print("Zdravo, rabotime so GIT!")
